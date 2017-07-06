@@ -80,7 +80,7 @@ produces
 Further changes are described in the Changelog below.
 
 
-## Changelog - Form 4.2.0
+## Changelog - Form 4.2.0 (2017-07-06)
 
 ## Added
 

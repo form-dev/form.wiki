@@ -1,4 +1,4 @@
-# Using a package manager
+## Using a package manager
 
 The easiest way to install a stable version of FORM would be to use
 a package manager, although package managers tend to have old versions
@@ -14,7 +14,7 @@ pacaur -S form
 brew install tueda/form/form
 ```
 
-# Building from the source distribution
+## Building from the source distribution
 
 You can build your own FORM binaries on Unix-like systems. To compile
 FORM sources, you need reasonably modern C and C++ compilers and the
@@ -58,7 +58,7 @@ to the `./configure` script.  In addition to `form`, `tform` will be
 compiled when POSIX Threads are available. More advanced options are
 found in the help message shown by `./configure --help`.
 
-# Building from the source repository
+## Building from the source repository
 
 If you are not satisfied with a release version for some reason, you can
 build FORM from the development repository. This requires additional

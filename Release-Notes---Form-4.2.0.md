@@ -144,7 +144,7 @@ Storage for spectator terms.
 - `Identify`
   - `all` option generates all matches
 - `If`
-  - `occurs_()` checks if variables occur inside the current term
+  - `occurs()` checks if variables occur inside the current term
 - `PolyRatFun`
   - the second function `RAT` as the reciprocal of a `polyratfun`
   - `expand` and `divergence` options to expand `polyratfun` with respect to

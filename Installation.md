@@ -57,6 +57,8 @@ installation path can be changed by passing the `--prefix=DIR` option
 to the `./configure` script.  In addition to `form`, `tform` will be
 compiled when POSIX Threads are available. More advanced options are
 found in the help message shown by `./configure --help`.
+The file "[INSTALL](https://github.com/vermaseren/form/blob/master/INSTALL)"
+also contains description of some options.
 
 ## Building from the source repository
 

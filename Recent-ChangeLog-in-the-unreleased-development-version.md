@@ -1,0 +1,13 @@
+This page describes changes in the repository after the latest release.
+It will be occasionally updated. See also the [full log](https://github.com/vermaseren/form/compare/v4.2.0...master).
+ 
+## Changelog - FORM (Unreleased)
+
+## Fixed
+
+- Fixed a bug that caused a pattern matching failure for restricted numbers in ex-Polyratfun
+  ([#55](https://github.com/vermaseren/form/issues/55))
+- Fixed corrupted characters from the prepreocessor calculator when the result is the most negative integer
+  ([#219](https://github.com/vermaseren/form/issues/219))
+- Fixed a crash on accessing the first `#factdollar` factor of an integer
+  ([#222](https://github.com/vermaseren/form/issues/222))

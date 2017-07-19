@@ -1,6 +1,6 @@
 This page describes changes in the repository after the latest release.
 It will be occasionally updated. See also the [full log](https://github.com/vermaseren/form/compare/v4.2.0...master).
- 
+
 ## Changelog - FORM (Unreleased)
 
 ## Fixed

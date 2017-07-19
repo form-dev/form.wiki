@@ -1,4 +1,4 @@
-This page describes changes in the repository after the latest release.
+This page describes changes in the repository after the [[latest release|Release-Notes---Form-4.2.0]].
 It will be occasionally updated. See also the [full log](https://github.com/vermaseren/form/compare/v4.2.0...master).
 
 ## Changelog - FORM (Unreleased)

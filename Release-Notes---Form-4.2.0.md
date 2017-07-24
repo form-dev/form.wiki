@@ -82,6 +82,12 @@ Further changes are described in the Changelog below.
 
 ## Changelog - Form 4.2.0 (2017-07-06)
 
+## Caveats
+
+- Duplicated labels in a module now give compiler errors, which were just ignored in previous versions
+  ([#69](https://github.com/vermaseren/form/issues/69))
+- Introduction of pattern matching with *minus vector* may break programs written for previous versions. Now `f(-v?)` matches with both `f(-p)` (where `v = p`) and `f(p)` (`v = -p`). To avoid the latter match, one need to use `vector_` as `f(-v?vector_)`.
+
 ## Added
 
 ### [Dictionaries](https://www.nikhef.nl/~form/maindir/documentation/reference/online/online.html#dictionaries)
@@ -182,8 +188,6 @@ Storage for spectator terms.
   ([#17](https://github.com/vermaseren/form/issues/17))
 - The test suite was rewritten to work without `strace`
   ([#20](https://github.com/vermaseren/form/issues/20))
-- Duplicated labels in a module now give compiler errors
-  ([#69](https://github.com/vermaseren/form/issues/69))
 - Setup options `path` and `incdir` are now available as in the reference manual
   ([#72](https://github.com/vermaseren/form/issues/72))
 - Sets now can have negative vectors

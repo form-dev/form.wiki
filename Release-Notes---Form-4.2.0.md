@@ -84,9 +84,14 @@ Further changes are described in the Changelog below.
 
 ## Caveats
 
-- Duplicated labels in a module now give compiler errors, which were just ignored in previous versions
+- Duplicated labels in a module now give compiler errors, which were just
+  ignored in previous versions
   ([#69](https://github.com/vermaseren/form/issues/69))
-- Introduction of pattern matching with *minus vector* may break programs written for previous versions. Now `f(-v?)` matches with both `f(-p)` (where `v = p`) and `f(p)` (`v = -p`). To avoid the latter match, one need to use `vector_` as `f(-v?vector_)`.
+- Introduction of pattern matching with *minus vector* may break programs
+  written for previous versions. Now `f(-v?)` matches with both `f(-p)`
+  (where `v = p`) and `f(p)` (`v = -p`) (but does not match with a generic
+  vector-like object like `f(p+q)`, which is currently not supported).
+  To avoid the latter match, one need to use `vector_` as `f(-v?vector_)`.
 
 ## Added
 

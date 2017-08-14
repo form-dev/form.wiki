@@ -90,8 +90,8 @@ Further changes are described in the Changelog below.
 - Introduction of pattern matching with *minus vector* may break programs
   written for previous versions. Now `f(-v?)` matches with both `f(-p)`
   (where `v = p`) and `f(p)` (`v = -p`) (but does not match with a generic
-  vector-like object like `f(p+q)`, which is currently not supported).
-  To avoid the latter match, one need to use `vector_` as `f(-v?vector_)`.
+  vector-like object, e.g., `f(p+q)`, which is currently not supported).
+  To avoid the latter match, one needs to use `vector_` as `f(-v?vector_)`.
 
 ## Added
 

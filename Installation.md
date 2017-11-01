@@ -52,9 +52,10 @@ to type the following commands in the generated directory:
 make
 sudo make install
 ```
-By default, `make install` installs FORM into `/local/bin`.  This
+By default, `make install` installs binaries into `/usr/local/bin`.  This
 installation path can be changed by passing the `--prefix=DIR` option
-to the `./configure` script.  In addition to `form`, `tform` will be
+to the `./configure` script. You can also manually copy the compiled
+binary `sources/form` to any directory. In addition to `form`, `tform` will be
 compiled when POSIX Threads are available. More advanced options are
 found in the help message shown by `./configure --help`.
 The file "[INSTALL](https://github.com/vermaseren/form/blob/master/INSTALL)"

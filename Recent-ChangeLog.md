@@ -14,3 +14,5 @@ It will be occasionally updated. See also the [full log](https://github.com/verm
   ([#219](https://github.com/vermaseren/form/issues/219))
 - Fixed a crash on accessing the first `#factdollar` factor of an integer
   ([#222](https://github.com/vermaseren/form/issues/222))
+- Fixed some bug in LHS patterns with poly(rat)fun and symbols
+  ([8e8b0ae](https://github.com/vermaseren/form/commit/8e8b0ae7b5b660165e55088db411314b050bf5d0))

@@ -7,6 +7,8 @@ It will be occasionally updated. See also the [full log](https://github.com/verm
 
 - Fixed a bug that caused a pattern matching failure for restricted numbers in ex-Polyratfun
   ([#55](https://github.com/vermaseren/form/issues/55))
+- Fixed crashes in routines for gzip decompression
+  ([#95](https://github.com/vermaseren/form/issues/95))
 - Fixed some portability issues
   ([#217](https://github.com/vermaseren/form/issues/217),
    [#223](https://github.com/vermaseren/form/issues/223))

@@ -18,5 +18,11 @@ It will be occasionally updated. See also the [full log](https://github.com/verm
   ([#222](https://github.com/vermaseren/form/issues/222))
 - Fixed memory leaks in routines for gzip compression
   ([#248](https://github.com/vermaseren/form/issues/248))
+- Fixed a bug that made `gcd_` may give wrong results
+  ([#258](https://github.com/vermaseren/form/issues/258))
+- Fixed a bug in the polynomial GCD routine
+  ([#260](https://github.com/vermaseren/form/issues/260))
+- Fixed a wrong "Division by zero" runtime error by `mul_(x,0)`
+  ([#261](https://github.com/vermaseren/form/issues/261))
 - Fixed some bug in LHS patterns with poly(rat)fun and symbols
   ([8e8b0ae](https://github.com/vermaseren/form/commit/8e8b0ae7b5b660165e55088db411314b050bf5d0))

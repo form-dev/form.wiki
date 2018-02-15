@@ -1,7 +1,12 @@
-This page describes changes in the repository after the [[latest release|Release-Notes---Form-4.2.0]].
-It will be occasionally updated. See also the [full log](https://github.com/vermaseren/form/compare/v4.2.0...master).
+This page describes changes in the repository after the [[latest release|Release-Notes---Form-4.2.0]]. The format is more or less the same as [Keep a Changelog](https://keepachangelog.com/). It will be occasionally updated. See also the [full git logs](https://github.com/vermaseren/form/compare/v4.2.0...master).
 
 ## Changelog - FORM (Unreleased)
+
+## Changed
+
+- Removed an inefficiency when many expressions are defined
+  ([a261560, 536e778, 7599180](https://github.com/vermaseren/form/compare/8e3cac5c34e1c6b4dca7424efd120d1a40b4c75a...7599180782adfa9ca63b9d9cf1de0fd4ff590f21?w=1
+); see also [#215 (comment)](https://github.com/vermaseren/form/issues/215#issuecomment-365271437))
 
 ## Fixed
 

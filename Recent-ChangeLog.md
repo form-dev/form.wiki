@@ -14,6 +14,8 @@ This page describes changes in the repository after the [[latest release|Release
   ([#55](https://github.com/vermaseren/form/issues/55))
 - Fixed crashes in routines for gzip decompression
   ([#95](https://github.com/vermaseren/form/issues/95))
+- Fixed `content_` for polynomials with constant terms
+  ([#185](https://github.com/vermaseren/form/issues/185))
 - Fixed some portability issues
   ([#217](https://github.com/vermaseren/form/issues/217),
    [#223](https://github.com/vermaseren/form/issues/223))

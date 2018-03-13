@@ -31,3 +31,5 @@ This page describes changes in the repository after the [[latest release|Release
   ([#261](https://github.com/vermaseren/form/issues/261))
 - Fixed some bug in LHS patterns with poly(rat)fun and symbols
   ([8e8b0ae](https://github.com/vermaseren/form/commit/8e8b0ae7b5b660165e55088db411314b050bf5d0))
+- Fixed the problem that `content` did not handle functions properly
+  ([6eae467](https://github.com/vermaseren/form/commit/6eae467b6188054b47b110a4d3b921ad338c98bb))

@@ -31,6 +31,8 @@ This page describes changes in the repository after the [[latest release|Release
   ([#260](https://github.com/vermaseren/form/issues/260))
 - Fixed a wrong "Division by zero" runtime error by `mul_(x,0)`
   ([#261](https://github.com/vermaseren/form/issues/261))
+- Fixed a bug that caused wrong results in code optimization
+  ([#272](https://github.com/vermaseren/form/issues/272))
 - Fixed some bug in LHS patterns with poly(rat)fun and symbols
   ([8e8b0ae](https://github.com/vermaseren/form/commit/8e8b0ae7b5b660165e55088db411314b050bf5d0))
 - Fixed the problem that `content_` did not handle functions properly

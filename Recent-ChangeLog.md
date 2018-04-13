@@ -33,7 +33,7 @@ This page describes changes in the repository after the [[latest release|Release
   ([#261](https://github.com/vermaseren/form/issues/261))
 - Fixed a bug that caused wrong results in code optimization
   ([#272](https://github.com/vermaseren/form/issues/272))
-- Fixed `addargs` for the case that the result becomes `0`
+- Fixed `transform,addargs` for the case that the result becomes `0`
   ([#277](https://github.com/vermaseren/form/issues/277))
 - Fixed some bug in LHS patterns with poly(rat)fun and symbols
   ([8e8b0ae](https://github.com/vermaseren/form/commit/8e8b0ae7b5b660165e55088db411314b050bf5d0))

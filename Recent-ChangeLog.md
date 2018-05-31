@@ -14,7 +14,7 @@ This page describes changes in the repository after the [[latest release|Release
 - Removed an inefficiency when many expressions are defined
   ([a261560, 536e778, 7599180](https://github.com/vermaseren/form/compare/8e3cac5c34e1c6b4dca7424efd120d1a40b4c75a...7599180782adfa9ca63b9d9cf1de0fd4ff590f21?w=1
 ); see also [#215 (comment)](https://github.com/vermaseren/form/issues/215#issuecomment-365271437))
-- Improved the merge sort inside inside memory based on [Timsort](https://en.wikipedia.org/wiki/Timsort)
+- Improved the merge sort inside memory based on [Timsort](https://en.wikipedia.org/wiki/Timsort)
   ([f1b83ae](https://github.com/vermaseren/form/commit/f1b83ae78e33cbc35b2a7d3c66e0dd0012beaa15))
 
 ## Fixed

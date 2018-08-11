@@ -7,8 +7,10 @@ This page describes changes in the repository after the [[latest release|Release
 - (undocumented) Added `<filename>` option in the executable `Print` statement
   ([f94c1c8](https://github.com/vermaseren/form/commit/f94c1c8eb0d1b01ac40b31a63fec7cbe2ae70387))
 
-## Changed
+## Improved
 
+- Replaced the obsolete [`ftime()`](http://pubs.opengroup.org/onlinepubs/009604499/functions/ftime.html) function with [`clock_gettime()`](http://pubs.opengroup.org/onlinepubs/9699919799/functions/clock_getres.html) when the latter is available
+  ([#276](https://github.com/vermaseren/form/issues/276))
 - Improved the algorithms of division and reminder for non-monic multivariate polynomials
   ([#281](https://github.com/vermaseren/form/issues/281))
 - Removed an inefficiency when many expressions are defined

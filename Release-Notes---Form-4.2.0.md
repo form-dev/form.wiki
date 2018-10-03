@@ -87,6 +87,8 @@ Further changes are described in the Changelog below.
 - Duplicated labels in a module now give compiler errors, which were just
   ignored in previous versions
   ([#69](https://github.com/vermaseren/form/issues/69))
+- Now FORM does not accept `:=` in defining expressions like `Local F := 1;` and gives compiler errors
+  ([84d7188](https://github.com/vermaseren/form/commit/84d71885c7a7a0fb23619f5aaf675e1c6be8ae8a?w=1))
 - Introduction of pattern matching with *minus vector* may break programs
   written for previous versions. Now `f(-v?)` matches with both `f(-p)`
   (where `v = p`) and `f(p)` (`v = -p`) (but does not match with a generic

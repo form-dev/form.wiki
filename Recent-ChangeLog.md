@@ -39,6 +39,8 @@ The setup parameter `JumpRatio` controls whehter the lookup of cases should be d
 
 - (undocumented) Added `<filename>` option in the executable `Print` statement
   ([f94c1c8](https://github.com/vermaseren/form/commit/f94c1c8eb0d1b01ac40b31a63fec7cbe2ae70387))
+- Added the `ordered` option for `set` declarations
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
 ## Improved
 

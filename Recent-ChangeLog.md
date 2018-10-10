@@ -4,6 +4,39 @@ This page describes changes in the repository after the [[latest release|Release
 
 ## Added
 
+### [Switch construction (at runtime)](https://www.nikhef.nl/~form/maindir/documentation/reference/online/online.html#substaswitch)
+
+- `Switch` ... `EndSwitch`
+- `Case`
+- `Default`
+- `Break`
+
+They are used for making a switch construction
+([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b)).
+For example,
+```
+id  f(x?$x) = f(x);
+switch $x;
+  case -1;
+*   some statements...
+    break;
+  case 3;
+*   more statements...
+    break;
+  case 4;
+*   can fall through...
+  case 5;
+*   and a few more...
+    break;
+  default;
+*   and the default action...
+    break;
+endswitch;
+```
+The setup parameter `JumpRatio` controls whehter the lookup of cases should be done by means of a jumptable or by binary searching, depending on the sparseness of the cases.
+
+### Statements
+
 - (undocumented) Added `<filename>` option in the executable `Print` statement
   ([f94c1c8](https://github.com/vermaseren/form/commit/f94c1c8eb0d1b01ac40b31a63fec7cbe2ae70387))
 

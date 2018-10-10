@@ -4,37 +4,6 @@ This page describes changes in the repository after the [[latest release|Release
 
 ## Added
 
-### [Switch construction (at runtime)](https://www.nikhef.nl/~form/maindir/documentation/reference/online/online.html#substaswitch)
-
-- `Switch` ... `EndSwitch`
-- `Case`
-- `Default`
-- `Break`
-
-They are used for making a switch construction
-([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b)).
-For example,
-```
-id  f(x?$x) = f(x);
-switch $x;
-  case -1;
-*   some statements...
-    break;
-  case 3;
-*   more statements...
-    break;
-  case 4;
-*   can fall through...
-  case 5;
-*   and a few more...
-    break;
-  default;
-*   and the default action...
-    break;
-endswitch;
-```
-The new setup parameter `JumpRatio` controls whether the lookup of cases should be done by means of a jumptable or by binary searching, depending on the sparseness of the cases.
-
 ### Command line options
 
 - `-z <TIMEOUT>` sets a timelimit in second for the program
@@ -43,16 +12,43 @@ The new setup parameter `JumpRatio` controls whether the lookup of cases should 
 - `Z` removes the `.str` file on crash
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
+### Setup parameters
+
+- `JumpRatio` controls whether the lookup of cases in `Switch` constructs (at runtime) should be done by means of a jumptable or by binary searching, depending on the sparseness of the cases
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
+
 ### Preprocessor
 
-- `#timeoutafter` starts a timer to terminate the current program with a given timeout
+- `#If`
+  - `sizeof()` gives the size of an expression or a $-variable in WORD
+    ([f942350](https://github.com/vermaseren/form/commit/f942350fe00b5d8c4ecca33ccdd2d5d7cd632231))
+- `#TimeoutAfter` starts a timer to terminate the current program with a given timeout
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
+- `#Write`
+  - `%+e` and `%+E` formats
+    ([f942350](https://github.com/vermaseren/form/commit/f942350fe00b5d8c4ecca33ccdd2d5d7cd632231))
 
 ### Statements
 
 - (undocumented) Added `<filename>` option in the executable `Print` statement
   ([f94c1c8](https://github.com/vermaseren/form/commit/f94c1c8eb0d1b01ac40b31a63fec7cbe2ae70387))
-- Added the `ordered` option for `set` declarations
+- Added the `ordered` option for `Set` declarations
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
+- [Switch construction (at runtime)](https://www.nikhef.nl/~form/maindir/documentation/reference/online/online.html#substaswitch)
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
+  - `Switch` ... `EndSwitch`
+  - `Case`
+  - `Default`
+  - `Break`
+
+  They are used for making a switch construction.
+
+### Functions
+
+- `sizeof_` gives the size of an expression or a $-variable in WORD
+  ([f942350](https://github.com/vermaseren/form/commit/f942350fe00b5d8c4ecca33ccdd2d5d7cd632231))
+
+- `topologies_` is used for [diagram generation](https://www.nikhef.nl/~form/maindir/documentation/reference/online/online.html#diagrams)
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
 ## Improved

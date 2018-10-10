@@ -25,7 +25,7 @@ This page describes changes in the repository after the [[latest release|Release
 - `#TimeoutAfter` starts a timer to terminate the current program with a given timeout
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 - `#Write`
-  - `%+e` and `%+E` formats
+  - In new `%+e` and `%+E` formats, each term starts on a new line
     ([f942350](https://github.com/vermaseren/form/commit/f942350fe00b5d8c4ecca33ccdd2d5d7cd632231))
 
 ### Statements

@@ -33,7 +33,20 @@ switch $x;
     break;
 endswitch;
 ```
-The setup parameter `JumpRatio` controls whehter the lookup of cases should be done by means of a jumptable or by binary searching, depending on the sparseness of the cases.
+The new setup parameter `JumpRatio` controls whether the lookup of cases should be done by means of a jumptable or by binary searching, depending on the sparseness of the cases.
+
+### Command line options
+
+- `-z <TIMEOUT>` sets a timelimit in second for the program
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
+
+- `Z` removes the `.str` file on crash
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
+
+### Preprocessor
+
+- `#timeoutafter` starts a timer to terminate the current program with a given timeout
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
 ### Statements
 

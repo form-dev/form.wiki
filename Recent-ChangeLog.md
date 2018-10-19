@@ -4,7 +4,8 @@ This page describes changes in the repository after the [[latest release|Release
 
 ## Caveats
 
-- The default memory usage has been increased: `400MB` -> `2GB` for the 64-bit sequential version
+- (undocumented; need to change the default setup parameters in the manual)
+  The default memory usage has been increased: `400MB` -> `2GB` for the 64-bit sequential version
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
 ## Added

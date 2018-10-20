@@ -3,6 +3,7 @@
 The easiest way to install a stable version of FORM would be to use
 a package manager, although package managers tend to have old versions
 of FORM in their official repositories or FORM may be not available.
+(See [Repology](https://repology.org/metapackage/form/versions).)
 As of July 2017, there are a few user repositories for package managers
 to install FORM 4.2.0.
 - [AUR](https://aur.archlinux.org/) (Arch Linux)

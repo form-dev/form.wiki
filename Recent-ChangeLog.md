@@ -23,16 +23,24 @@ This page describes changes in the repository after the [[latest release|Release
 - `JumpRatio` controls whether the lookup of cases in `Switch` constructs (at runtime) should be done by means of a jumptable or by binary searching, depending on the sparseness of the cases
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
-### Preprocessor
+### Preprocessor instructions
 
 - `#If`
   - `sizeof()` gives the size of an expression or a $-variable in WORD
     ([f942350](https://github.com/vermaseren/form/commit/f942350fe00b5d8c4ecca33ccdd2d5d7cd632231))
+- `#System`
+  - (undocumented) `-e` option ignores an error returned by the `system()` C-library function. The error code is stored in `SYSTEMERROR_`
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 - `#TimeoutAfter` starts a timer to terminate the current program with a given timeout
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 - `#Write`
   - In new `%+e` and `%+E` formats, each term starts on a new line
     ([f942350](https://github.com/vermaseren/form/commit/f942350fe00b5d8c4ecca33ccdd2d5d7cd632231))
+
+### Preprocessor variables
+
+- (undocumented) `SYSTEMERROR_`: see `#System -e`
+  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
 ### Statements
 

@@ -15,7 +15,7 @@ This page describes changes in the repository after the [[latest release|Release
 - `-z <TIMEOUT>` sets a timelimit in second for the program
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
-- `Z` removes the `.str` file on crash
+- `-Z` removes the `.str` file on crash
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
 ### Setup parameters

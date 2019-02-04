@@ -6,8 +6,7 @@ For a full overview of all the changes made, see the [full git logs](https://git
 
 #### Caveats
 
-- (undocumented; need to change the default setup parameters in the manual)
-  The default memory usage has been increased: `400MB` -> `2GB` for the 64-bit sequential version
+- The default memory usage has been increased: `400MB` -> `2GB` for the 64-bit sequential version
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
 ### Added

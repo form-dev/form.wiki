@@ -4,8 +4,8 @@ The easiest way to install a stable version of FORM would be to use
 a package manager, although package managers tend to have old versions
 of FORM in their official repositories or FORM may be not available
 (see [Repology](https://repology.org/metapackage/form/versions)).
-As of July 2017, there are a few user repositories for package managers
-to install FORM 4.2.0.
+As of the beginning of February 2019, there are a few user repositories for package managers
+to install FORM 4.2.1:
 - [AUR](https://aur.archlinux.org/) (Arch Linux)
 ```
 pacaur -S form
@@ -27,7 +27,7 @@ can be installed by:
 sudo apt-get update
 sudo apt-get install build-essential libgmp-dev zlib1g-dev
 ```
-- Fedora 26
+- Fedora 29
 ```
 sudo dnf install gcc-c++ gmp-devel make zlib-devel
 ```
@@ -44,8 +44,8 @@ Source distributions of stable versions of FORM can be found in the
 [Releases](https://github.com/vermaseren/form/releases) page as
 files with the name `form-<version>.tar.gz`. (The page also contains
 pre-built reference manuals and binaries for some specific systems).
-As of July 2017, the latest source distribution is
-[form-4.2.0.tar.gz](https://github.com/vermaseren/form/releases/download/v4.2.0/form-4.2.0.tar.gz).
+As of February 2019, the latest source distribution is
+[form-4.2.1.tar.gz](https://github.com/vermaseren/form/releases/download/v4.2.1/form-4.2.1.tar.gz).
 After downloading the  source distribution and unpacking it, you need
 to type the following commands in the generated directory:
 ```
@@ -77,7 +77,7 @@ which needs [Ruby](https://www.ruby-lang.org/en/) with the so-called
 sudo apt-get update
 sudo apt-get install automake git ruby
 ```
-- Fedora 26
+- Fedora 29
 ```
 sudo dnf install automake git ruby rubygem-test-unit
 ```

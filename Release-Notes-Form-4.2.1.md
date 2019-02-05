@@ -95,6 +95,8 @@ For a full overview of all the changes made, see the [full git logs](https://git
   ([#222](https://github.com/vermaseren/form/issues/222))
 - Fixed memory leaks in routines for gzip compression
   ([#248](https://github.com/vermaseren/form/issues/248))
+- Fixed a memory bug for local $-variables in TFORM
+  ([#253](https://github.com/vermaseren/form/issues/253))
 - Fixed a bug that made `gcd_` give wrong results
   ([#258](https://github.com/vermaseren/form/issues/258))
 - Fixed a bug in the polynomial GCD routine

@@ -20,25 +20,30 @@ brew install tueda/form/form
 You can build your own FORM binaries on Unix-like systems. To compile
 FORM sources, you need reasonably modern C and C++ compilers and the
 `make` utility. We recommend to build FORM with two external libraries,
-[GMP](https://gmplib.org/) and [zlib](https://zlib.net/). All of them
-can be installed by:
+[GMP](https://gmplib.org/) and [zlib](https://zlib.net/).
+Moreover, it is highly recommended to run
+the [test suite](https://github.com/vermaseren/form/tree/master/check/)
+to check whether executables are correctly compiled,
+which needs [Ruby](https://www.ruby-lang.org/en/) with the so-called
+`test/unit` library.
+All of them can be installed by:
 - Debian or Ubuntu
 ```
 sudo apt-get update
-sudo apt-get install build-essential libgmp-dev zlib1g-dev
+sudo apt-get install build-essential libgmp-dev ruby zlib1g-dev
 ```
 - Fedora 29
 ```
-sudo dnf install gcc-c++ gmp-devel make zlib-devel
+sudo dnf install gcc-c++ gmp-devel make ruby rubygem-test-unit zlib-devel
 ```
 - CentOS 7
 ```
-sudo yum install gcc-c++ gmp-devel make zlib-devel
+sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel
 ```
 - Cygwin (with apt-cyg)
 ```
 apt-cyg update
-apt-cyg install gcc-g++ libgmp-devel make zlib-devel
+apt-cyg install gcc-g++ libgmp-devel make ruby zlib-devel
 ```
 Source distributions of stable versions of FORM can be found in the
 [Releases](https://github.com/vermaseren/form/releases) page as
@@ -51,6 +56,7 @@ to type the following commands in the generated directory:
 ```
 ./configure
 make
+make check
 sudo make install
 ```
 By default, `make install` installs binaries into `/usr/local/bin`.  This
@@ -68,27 +74,22 @@ If you are not satisfied with a release version for some reason, you can
 build FORM from the development repository. This requires additional
 software: [Git](https://git-scm.com/) and
 [Autoconf](https://www.gnu.org/software/autoconf/)/[Automake](https://www.gnu.org/software/automake/).
-Moreover, it is highly recommended to run
-the [test suite](https://github.com/vermaseren/form/tree/master/check/),
-which needs [Ruby](https://www.ruby-lang.org/en/) with the so-called
-`test/unit` library. They can be installed by:
+They can be installed by, in addition to the packages shown in the previous section:
 - Debian or Ubuntu
 ```
-sudo apt-get update
-sudo apt-get install automake git ruby
+sudo apt-get install automake git
 ```
 - Fedora 29
 ```
-sudo dnf install automake git ruby rubygem-test-unit
+sudo dnf install automake git
 ```
 - CentOS 7
 ```
-sudo yum install automake git ruby rubygem-minitest
+sudo yum install automake git
 ```
 - Cygwin (with apt-cyg)
 ```
-apt-cyg update
-apt-cyg install automake git ruby
+apt-cyg install automake git
 ```
 Then, you can clone the repository by
 ```

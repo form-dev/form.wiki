@@ -1,10 +1,15 @@
 This page describes changes in the repository after the [[latest release|Release-Notes-Form-4.2.1]]. The format is more or less the same as [Keep a Changelog](https://keepachangelog.com/). It will be occasionally updated. See also the [full git logs](https://github.com/vermaseren/form/compare/v4.2.1...master).
 
-## Changelog - FORM (Unreleased)
+# Changelog - FORM (Unreleased)
 
-Nothing for now.
+## Added
 
-## Undocumented changes - FORM 4.2.1 (2019-02-01)
+### Statements
+
+- Add `allfloat` option for `Format`
+  ([#216](https://github.com/vermaseren/form/issues/216))
+
+# Undocumented changes - FORM 4.2.1 (2019-02-01)
 
 They should be documented in the reference manual???
 

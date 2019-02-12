@@ -1,4 +1,4 @@
-This release is a minor update from 4.2.0 and mostly contains bug fixes. Below, the most notable changes are listed.
+This release is a minor update from [4.2.0](https://github.com/vermaseren/form/wiki/Release-Notes---Form-4.2.0) and mostly contains bug fixes. Below, the most notable changes are listed.
 
 For a full overview of all the changes made, see the [full git logs](https://github.com/vermaseren/form/compare/v4.2.0...v4.2.1).
 

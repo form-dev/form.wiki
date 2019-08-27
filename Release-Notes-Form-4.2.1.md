@@ -2,7 +2,7 @@ This release is a minor update from [4.2.0](https://github.com/vermaseren/form/w
 
 For a full overview of all the changes made, see the [full git logs](https://github.com/vermaseren/form/compare/v4.2.0...v4.2.1).
 
-### Changelog - FORM 4.2.1
+### Changelog - FORM 4.2.1 (2019-02-01)
 
 #### Caveats
 

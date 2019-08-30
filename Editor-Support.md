@@ -1,0 +1,12 @@
+The following editors have some support for FORM.
+
+If you know more editors/IDEs/plugins that support FORM, please make a comment in [vermaseren/form#320](https://github.com/vermaseren/form/issues/320)!
+
+### [Gedit](https://wiki.gnome.org/Apps/Gedit) (and other tools using GtkSourceView, e.g., Gnome Builder)
+
+- [vsht/form.lang](https://github.com/vsht/form.lang): syntax highlighting
+
+### [Vim](https://www.vim.org/)/[Neovim](https://neovim.io/)
+
+- Builtin FORM 2 syntax highlighting ([file](https://github.com/vim/vim/blob/master/runtime/syntax/form.vim))
+- [tueda/form.vim](https://github.com/tueda/form.vim): syntax highlighting for FORM 4 and later

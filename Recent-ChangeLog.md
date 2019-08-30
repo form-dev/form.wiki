@@ -9,6 +9,11 @@ This page describes changes in the repository after the [[latest release|Release
 - Add `allfloat` option for `Format`
   ([#216](https://github.com/vermaseren/form/issues/216))
 
+## Fixed
+
+- Fixed a bug that caused disaster in adding many tables into a tablebase
+  ([#318](https://github.com/vermaseren/form/issues/318))
+
 # Undocumented changes - FORM 4.2.1 (2019-02-01)
 
 They should be documented in the reference manual???

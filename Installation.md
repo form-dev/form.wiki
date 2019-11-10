@@ -104,3 +104,7 @@ make
 make check
 sudo make install
 ```
+
+# Continuous integration
+
+A Github Action ([setup-form](https://github.com/marketplace/actions/set-up-form)) is available.

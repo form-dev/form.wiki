@@ -19,7 +19,7 @@ brew install tueda/form/form
 
 You can build your own FORM binaries on Unix-like systems. To compile
 FORM sources, you need reasonably modern C and C++ compilers and the
-`make` utility. We recommend to build FORM with two external libraries,
+`make` utility. We recommend building FORM with two external libraries,
 [GMP](https://gmplib.org/) and [zlib](https://zlib.net/).
 Moreover, it is highly recommended to run
 the [test suite](https://github.com/vermaseren/form/tree/master/check/)
@@ -66,7 +66,7 @@ binary `sources/form` to any directory. In addition to `form`, `tform` will be
 compiled when POSIX Threads are available. More advanced options are
 found in the help message shown by `./configure --help`.
 The file "[INSTALL](https://github.com/vermaseren/form/blob/master/INSTALL)"
-also contains description of some options.
+also contains descriptions of some options.
 
 ## Building from the source repository
 
@@ -105,6 +105,6 @@ make check
 sudo make install
 ```
 
-# Continuous integration
+## Continuous integration
 
 A Github Action ([setup-form](https://github.com/marketplace/actions/set-up-form)) is available.

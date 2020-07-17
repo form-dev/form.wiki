@@ -8,11 +8,25 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Add `allfloat` option for `Format`
   ([#216](https://github.com/vermaseren/form/issues/216))
+  (no test, undocumented)
 
 ## Fixed
 
-- Fixed a bug that caused disaster in adding many tables into a tablebase
+- Fixed *disaster* in adding many tables into a tablebase
   ([#318](https://github.com/vermaseren/form/issues/318))
+
+- Fixed crash when `ArgToExtraSymbol` is used for a function containing `g5_`
+  ([#340](https://github.com/vermaseren/form/issues/340))
+
+- Fixed incorrectly sorted `PolyRatFun` function arguments when `Argument` environment is used
+  ([#345](https://github.com/vermaseren/form/issues/345))
+
+- Fixed unreplaced power signs by dictionaries
+  ([#358](https://github.com/vermaseren/form/issues/358))
+
+- Fixed inconsistent power signs with `Format reduce`
+  ([#359](https://github.com/vermaseren/form/issues/359))
+
 
 # Undocumented changes - FORM 4.2.1 (2019-02-01)
 

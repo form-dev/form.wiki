@@ -10,7 +10,17 @@ This page describes changes in the repository after the [[latest release|Release
   ([#216](https://github.com/vermaseren/form/issues/216))
   (no test, undocumented)
 
+
+## Changed
+
+- Changed behaviour of `On fewerstatistics 0`
+  ([#285](https://github.com/vermaseren/form/issues/285))
+
+
 ## Fixed
+
+- Fixed the `Exit` statement in TFORM
+  ([#14](https://github.com/vermaseren/form/issues/14))
 
 - Fixed *disaster* in adding many tables into a tablebase
   ([#318](https://github.com/vermaseren/form/issues/318))

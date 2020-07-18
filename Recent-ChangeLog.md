@@ -19,7 +19,10 @@ This page describes changes in the repository after the [[latest release|Release
 
 ## Fixed
 
-- Fixed the `Exit` statement in TFORM
+- Fixed crash for `#optimize` a trivial expression with `Bracket`
+  ([#7](https://github.com/vermaseren/form/issues/7))
+
+- Fixed `Exit` statement in TFORM
   ([#14](https://github.com/vermaseren/form/issues/14))
 
 - Fixed *disaster* in adding many tables into a tablebase

@@ -34,6 +34,9 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed incorrectly sorted `PolyRatFun` function arguments when `Argument` environment is used
   ([#345](https://github.com/vermaseren/form/issues/345))
 
+- Fixed `FactArg,(0)`
+  ([#353](https://github.com/vermaseren/form/issues/353))
+
 - Fixed unreplaced power signs by dictionaries
   ([#358](https://github.com/vermaseren/form/issues/358))
 

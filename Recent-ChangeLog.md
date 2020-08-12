@@ -25,6 +25,9 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed `Exit` statement in TFORM
   ([#14](https://github.com/vermaseren/form/issues/14))
 
+- Fixed crash by `replace_` for nested functions
+  ([#307](https://github.com/vermaseren/form/issues/307))
+
 - Fixed *disaster* in adding many tables into a tablebase
   ([#318](https://github.com/vermaseren/form/issues/318))
 

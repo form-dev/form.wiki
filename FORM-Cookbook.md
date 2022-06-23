@@ -1,6 +1,3 @@
-FORM Cookbook
-=============
-
 In the FORM Cookbook we will go through several common patterns and use-cases in FORM and provide ways to work around certain shortcomings.
 
 Matching symbols and functions

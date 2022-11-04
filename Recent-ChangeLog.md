@@ -31,6 +31,9 @@ This page describes changes in the repository after the [[latest release|Release
 - The setup parameter`ContinuationLines` now affects all languages in addition to Fortran and `0` means infinity
   ([#394](https://github.com/vermaseren/form/pull/394))
 
+- The `Format` statement (except `Format <number>`) now does not reset the number of characters per line
+  ([dd1a71c](https://github.com/vermaseren/form/commit/dd1a71ce1dfceacdd4e4279c08bb32df84a6c759))
+
 ## Fixed
 
 - Fixed crash for `#optimize` a trivial expression with `Bracket`

@@ -23,6 +23,10 @@ This page describes changes in the repository after the [[latest release|Release
 - Added the Möbius function `moebius_`
   ([0da2724](https://github.com/vermaseren/form/commit/0da2724bb54e47a9ee5b571095fec8df5a644216))
 
+### Documentation
+
+- Added the [FORM cookbook](https://github.com/vermaseren/form/wiki/FORM-Cookbook) with practical examples
+
 ## Changed
 
 - Changed behaviour of `On fewerstatistics 0`

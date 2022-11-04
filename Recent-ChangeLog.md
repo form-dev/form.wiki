@@ -4,12 +4,16 @@ This page describes changes in the repository after the [[latest release|Release
 
 ## Added
 
+### Command-line options
+
+- Added `-C` flag to specify a custom log filename
+  ([b0e72a8](https://github.com/vermaseren/form/commit/b0e72a834eb5d1d057e91202201ff21013838be4))
+
 ### Statements
 
-- Add `allfloat` option for `Format`
+- Added `allfloat` option for `Format`
   ([#216](https://github.com/vermaseren/form/issues/216))
   (no test, undocumented)
-
 
 ## Changed
 

@@ -6,6 +6,9 @@ This page describes changes in the repository after the [[latest release|Release
 
 ### Command-line options
 
+- Input filename `-` to use the standard input
+  ([#265](https://github.com/vermaseren/form/pull/265))
+
 - Added `-C` flag to specify a custom log filename
   ([b0e72a8](https://github.com/vermaseren/form/commit/b0e72a834eb5d1d057e91202201ff21013838be4))
 
@@ -15,11 +18,18 @@ This page describes changes in the repository after the [[latest release|Release
   ([#216](https://github.com/vermaseren/form/issues/216))
   (no test, undocumented)
 
+### Functions
+
+- Added the Möbius function `moebius_`
+  ([0da2724](https://github.com/vermaseren/form/commit/0da2724bb54e47a9ee5b571095fec8df5a644216))
+
 ## Changed
 
 - Changed behaviour of `On fewerstatistics 0`
   ([#285](https://github.com/vermaseren/form/issues/285))
 
+- The setup parameter`ContinuationLines` now affects all languages in addition to Fortran and `0` means infinity
+  ([#394](https://github.com/vermaseren/form/pull/394))
 
 ## Fixed
 
@@ -34,6 +44,9 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Fixed *disaster* in adding many tables into a tablebase
   ([#318](https://github.com/vermaseren/form/issues/318))
+
+- Fixed implicitly or autodeclared dimension of autodeclared indices
+  ([#324](https://github.com/vermaseren/form/issues/324), [#325](https://github.com/vermaseren/form/issues/325), [#405](https://github.com/vermaseren/form/issues/405))
 
 - Fixed crash when `ArgToExtraSymbol` is used for a function containing `g5_`
   ([#340](https://github.com/vermaseren/form/issues/340))

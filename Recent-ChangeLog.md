@@ -16,7 +16,7 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Added `allfloat` option for `Format`
   ([#216](https://github.com/vermaseren/form/issues/216))
-  (no test, undocumented)
+  (~~no test~~ test prepared, undocumented)
 
 ### Functions
 
@@ -26,6 +26,7 @@ This page describes changes in the repository after the [[latest release|Release
 ### Documentation
 
 - Added the [FORM cookbook](https://github.com/vermaseren/form/wiki/FORM-Cookbook) with practical examples
+  ([#409](https://github.com/vermaseren/form/issues/409))
 
 ## Changed
 

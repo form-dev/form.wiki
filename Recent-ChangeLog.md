@@ -16,7 +16,6 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Added `allfloat` option for `Format`
   ([#216](https://github.com/vermaseren/form/issues/216))
-  (~~no test~~ test prepared, undocumented)
 
 ### Functions
 
@@ -73,32 +72,3 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Fixed `Denominators` for nested denominator functions
   ([#400](https://github.com/vermaseren/form/issues/400))
-
-
-# Undocumented changes - FORM 4.2.1 (2019-02-01)
-
-They should be documented in the reference manual???
-
-## Caveats
-
-- (undocumented; need to change the default setup parameters in the manual)
-  The default memory usage has been increased: `400MB` -> `2GB` for the 64-bit sequential version
-  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
-
-## Added
-
-### Preprocessor instructions
-
-- `#System`
-  - (undocumented) `-e` option ignores an error returned by the `system()` C-library function. The error code is stored in `SYSTEMERROR_`
-  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
-
-### Preprocessor variables
-
-- (undocumented) `SYSTEMERROR_`: see `#System -e`
-  ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
-
-### Statements
-
-- (undocumented) Added `<filename>` option in the executable `Print` statement
-  ([f94c1c8](https://github.com/vermaseren/form/commit/f94c1c8eb0d1b01ac40b31a63fec7cbe2ae70387))

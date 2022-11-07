@@ -71,6 +71,9 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed inconsistent power signs with `Format reduce`
   ([#359](https://github.com/vermaseren/form/issues/359))
 
+- Fixed `Denominators` for nested denominator functions
+  ([#400](https://github.com/vermaseren/form/issues/400))
+
 
 # Undocumented changes - FORM 4.2.1 (2019-02-01)
 

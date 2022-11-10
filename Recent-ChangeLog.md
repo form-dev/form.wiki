@@ -26,6 +26,7 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Added the [FORM cookbook](https://github.com/vermaseren/form/wiki/FORM-Cookbook) with practical examples
   ([#409](https://github.com/vermaseren/form/issues/409))
+- Documentation for features that were undocumented in the previous release (changed default setup parameters, `#System -e`, `SYSTEMERROR_`, `Print <filename>`).
 
 ## Changed
 

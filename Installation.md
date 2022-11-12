@@ -10,7 +10,7 @@ to install FORM 4.2.1:
 ```
 pacaur -S form
 ```
-- [Homebrew](https://brew.sh/) (macOS) / [Linuxbrew](http://linuxbrew.sh/) (Linux)
+- [Homebrew](https://brew.sh/) (macOS/Linux)
 ```
 brew install tueda/form/form
 ```
@@ -95,7 +95,7 @@ Then, you can clone the repository by
 ```
 git clone https://github.com/vermaseren/form
 ```
-which generates a `form` directory. Type the following commands in
+which generates a `form` directory. Note that [shallow clones](https://git-scm.com/docs/shallow) may not work because the build system needs to find the release tag. Type the following commands in
 the generated directory:
 ```
 autoreconf -i

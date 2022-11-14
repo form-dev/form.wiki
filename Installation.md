@@ -47,10 +47,13 @@ apt-cyg install gcc-g++ libgmp-devel make ruby zlib-devel
 ```
 Source distributions of stable versions of FORM can be found in the
 [Releases](https://github.com/vermaseren/form/releases) page as
-files with the name `form-<version>.tar.gz`. (The page also contains
-pre-built reference manuals and binaries for some specific systems).
+files with the name `form-<version>.tar.gz`.
 As of February 2019, the latest source distribution is
 [form-4.2.1.tar.gz](https://github.com/vermaseren/form/releases/download/v4.2.1/form-4.2.1.tar.gz).
+Note that GitHub provides "Source code (zip)" and "Source code (tar.gz)" links,
+but these are really "only source code" and insufficient for building.
+The page also contains pre-built reference manuals and binaries for some specific systems.
+
 After downloading the  source distribution and unpacking it, you need
 to type the following commands in the generated directory:
 ```
@@ -95,7 +98,8 @@ Then, you can clone the repository by
 ```
 git clone https://github.com/vermaseren/form
 ```
-which generates a `form` directory. Note that [shallow clones](https://git-scm.com/docs/shallow) may not work because the build system needs to find the release tag. Type the following commands in
+which generates a `form` directory. Note that [shallow clones](https://git-scm.com/docs/shallow) may not work because the build system needs to find the release tag.
+Then, type the following commands in
 the generated directory:
 ```
 autoreconf -i
@@ -107,4 +111,4 @@ sudo make install
 
 ## Continuous integration
 
-A Github Action ([setup-form](https://github.com/marketplace/actions/set-up-form)) is available.
+A GitHub Action ([setup-form](https://github.com/marketplace/actions/set-up-form)) is available.

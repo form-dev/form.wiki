@@ -1,9 +1,16 @@
+<!--
+TODO:
+- Update AUR/Homebrew.
+- Check installation on each OS.
+-->
+
 ## Using a package manager
 
 The easiest way to install a stable version of FORM would be to use
 a package manager, although package managers tend to have old versions
 of FORM in their official repositories or FORM may be not available
 (see [Repology](https://repology.org/metapackage/form/versions)).
+<!--
 As of the beginning of February 2019, there are a few user repositories for package managers
 to install FORM 4.2.1:
 - [AUR](https://aur.archlinux.org/) (Arch Linux)
@@ -14,6 +21,7 @@ pacaur -S form
 ```
 brew install tueda/form/form
 ```
+-->
 
 ## Building from the source distribution
 
@@ -48,8 +56,8 @@ apt-cyg install gcc-g++ libgmp-devel make ruby zlib-devel
 Source distributions of stable versions of FORM can be found in the
 [Releases](https://github.com/vermaseren/form/releases) page as
 files with the name `form-<version>.tar.gz`.
-As of February 2019, the latest source distribution is
-[form-4.2.1.tar.gz](https://github.com/vermaseren/form/releases/download/v4.2.1/form-4.2.1.tar.gz).
+As of November 2022, the latest source distribution is
+[form-4.3.0.tar.gz](https://github.com/vermaseren/form/releases/download/v4.3.0/form-4.3.0.tar.gz).
 Note that GitHub provides "Source code (zip)" and "Source code (tar.gz)" links,
 but these are really "only source code" and insufficient for building.
 The page also contains pre-built reference manuals and binaries for some specific systems.

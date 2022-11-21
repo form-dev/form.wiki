@@ -1,6 +1,6 @@
 Here we introduce FORM 4.3.0, which is a new minor release with some additional features and bug fixes. Below we list the most notable changes, fixes and improvements. The full change history can be found in the [full git logs](https://github.com/vermaseren/form/compare/v4.2.1...v4.3.0).
 
-## Changelog - FORM (2022-11-21)
+## Changelog - FORM 4.3.0 (2022-11-21)
 
 ### Added
 

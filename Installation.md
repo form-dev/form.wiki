@@ -10,9 +10,8 @@ The easiest way to install a stable version of FORM would be to use
 a package manager, although package managers tend to have old versions
 of FORM in their official repositories or FORM may be not available
 (see [Repology](https://repology.org/metapackage/form/versions)).
-<!--
-As of the beginning of February 2019, there are a few user repositories for package managers
-to install FORM 4.2.1:
+
+As of November 2022, at least the following user repositories for package managers to install FORM 4.3.0 are available:
 - [AUR](https://aur.archlinux.org/) (Arch Linux)
 ```
 pacaur -S form
@@ -21,7 +20,6 @@ pacaur -S form
 ```
 brew install tueda/form/form
 ```
--->
 
 ## Building from the source distribution
 

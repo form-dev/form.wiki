@@ -1,6 +1,5 @@
 <!--
 TODO:
-- Update AUR/Homebrew.
 - Check installation on each OS.
 -->
 
@@ -38,11 +37,11 @@ All of them can be installed by:
 sudo apt-get update
 sudo apt-get install build-essential libgmp-dev ruby zlib1g-dev
 ```
-- Fedora 29
+- Fedora
 ```
 sudo dnf install gcc-c++ gmp-devel make ruby rubygem-test-unit zlib-devel
 ```
-- CentOS 7
+- CentOS
 ```
 sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel
 ```
@@ -88,11 +87,11 @@ They can be installed by, in addition to the packages shown in the previous sect
 ```
 sudo apt-get install automake git
 ```
-- Fedora 29
+- Fedora
 ```
 sudo dnf install automake git
 ```
-- CentOS 7
+- CentOS
 ```
 sudo yum install automake git
 ```

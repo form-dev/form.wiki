@@ -2,7 +2,13 @@ This page describes changes in the repository after the [[latest release|Release
 
 # Changelog - FORM (Unreleased)
 
-None yet!
+### Fixed
+
+- Fixed build errors on 32-bit machines
+  ([#422](https://github.com/vermaseren/form/issues/422))
+
+- Fixed integer overflows in `moebius_` with large numbers
+  ([#430](https://github.com/vermaseren/form/issues/430))
 
 <!-- Example:
 

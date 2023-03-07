@@ -10,6 +10,9 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed integer overflows in `moebius_` with large numbers
   ([#430](https://github.com/vermaseren/form/issues/430))
 
+- Fixed possible memory errors in expanding user-defined preprocessor macros
+  ([#434](https://github.com/vermaseren/form/issues/434))
+
 <!-- Example:
 
 ## Added

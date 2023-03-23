@@ -13,6 +13,9 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed possible memory errors in expanding user-defined preprocessor macros
   ([#434](https://github.com/vermaseren/form/issues/434))
 
+- Fixed an extremely rare bug in the long division with GMP
+  ([#439](https://github.com/vermaseren/form/issues/439))
+
 <!-- Example:
 
 ## Added

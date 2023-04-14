@@ -41,7 +41,7 @@ With the following id statement we can linearize the `gamma`:
 ```
 repeat id once gamma(?a,p?!vector_,?b) = p(mudummy)*gamma(?a,mudummy,?b);
 ```
-which exploits the normalization order. Form first creates two terms and then it contracts with `gamma`, and thus yields
+which exploits the normalization order. FORM first creates two terms and then it contracts with `gamma`, yielding
 `gamma(p1)+gamma(p2)`.
 
 Nested matching

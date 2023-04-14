@@ -21,6 +21,29 @@ id p1?.p2? = dot(p1,p2);
 id dot(p1?,p2?)*f(p1?.p2?) = 1;
 ```
 
+Converting a function to a tensor
+---------------------------------
+A function containing sums of vectors cannot be converted to a tensor:
+
+```
+I mudummy;
+V p,p1,p2;
+CF gamma;
+T gammat;
+
+L F = gamma(p1+p2);
+id gamma(?a) = gammat(?a);
+```
+will crash with `Illegal substitution of argument field in tensor`.
+
+With the following id statement we can linearize the `gamma`: 
+
+```
+repeat id once gamma(?a,p?!vector_,?b) = p(mudummy)*gamma(?a,mudummy,?b);
+```
+which exploits the normalization order. Form first creates two terms and then it contracts with `gamma`, and thus yields
+`gamma(p1)+gamma(p2)`.
+
 Nested matching
 ---------------
 

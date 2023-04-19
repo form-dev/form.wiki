@@ -13,7 +13,7 @@ For a full overview of all the changes made, see the [full git logs](https://git
 
 #### Command line options
 
-- `-z <TIMEOUT>` sets a timelimit in second for the program
+- `-z<TIMEOUT>` sets a timelimit in second for the program
   ([689b72d](https://github.com/vermaseren/form/commit/689b72dd76f3da7b52ee0fd9bd00d325c1cc0c9b))
 
 - `-Z` removes the `.str` file on crash

@@ -2,7 +2,14 @@ This page describes changes in the repository after the [[latest release|Release
 
 # Changelog - FORM (Unreleased)
 
-None yet!
+### Changes
+
+- Many changes (TODO: demystify them).
+
+### Fixed
+
+- Fixed typos in error messages for the `#breakdo` instruction
+  ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).
 
 <!-- Example:
 

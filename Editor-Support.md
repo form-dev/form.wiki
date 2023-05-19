@@ -14,3 +14,7 @@ If you know more editors/IDEs/plugins that support FORM, please make a comment i
 ### [Visual Studio Code](https://code.visualstudio.com/)
 
 - [benruijl/vscode-form](https://github.com/benruijl/vscode-form): syntax highlighting
+
+### [Emacs]()
+
+- [jl-wynen/form-mode](https://github.com/jl-wynen/form-mode): syntax highlighting, custom function to (un-)comment lines, code indentation, support for Flycheck, support for ac-mode

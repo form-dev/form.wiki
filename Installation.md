@@ -54,7 +54,7 @@ sudo dnf install gcc-c++ gmp-devel make ruby rubygem-test-unit zlib-devel
 ```
 sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel
 ```
-- Cygwin (with apt-cyg)
+- Cygwin (with apt-cyg<sup>[1](#myfootnote-apt-cyg)</sup>)
 ```
 apt-cyg update
 apt-cyg install gcc-g++ libgmp-devel make ruby zlib-devel
@@ -126,3 +126,11 @@ sudo make install
 ## Continuous integration
 
 A GitHub Action ([setup-form](https://github.com/marketplace/actions/set-up-form)) is available.
+
+
+## Footnotes
+
+<a id="myfootnote-apt-cyg"><sup>1</sup></a>
+Unfortunately, the original `apt-cyg` development has been [discontinued](https://github.com/transcode-open/apt-cyg/issues/74).
+Several forks can be found [here](https://github.com/kou1okada/apt-cyg) and [elsewhere](https://github.com/kou1okada/apt-cyg/blob/master/other_forks.md).
+Of course, you can also use the official GUI program `setup(-x86).exe` to install the dependencies.

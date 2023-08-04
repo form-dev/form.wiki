@@ -6,6 +6,11 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Many changes (TODO: demystify them).
 
+### Added
+
+- Partially implemented `#continuedo`
+  ([#433](https://github.com/vermaseren/form/pull/443)).
+
 ### Fixed
 
 - Fixed typos in error messages for the `#breakdo` instruction

@@ -27,7 +27,11 @@ brew install tueda/form/form
 
 ## Building from the source distribution
 
-You can build your own FORM binaries on Unix-like systems. To compile
+You can build your own FORM binaries on Unix-like systems
+(e.g., Linux, macOS,
+[Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/)
+or [Cygwin](https://www.cygwin.com/)).
+To compile
 FORM sources, you need reasonably modern C and C++ compilers and the
 `make` utility. We recommend building FORM with two external libraries,
 [GMP](https://gmplib.org/) and [zlib](https://zlib.net/).

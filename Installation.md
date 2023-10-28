@@ -133,4 +133,4 @@ A GitHub Action ([setup-form](https://github.com/marketplace/actions/set-up-form
 <a id="myfootnote-apt-cyg"><sup>1</sup></a>
 Unfortunately, the original `apt-cyg` development has been [discontinued](https://github.com/transcode-open/apt-cyg/issues/74).
 Several forks can be found [here](https://github.com/kou1okada/apt-cyg) and [elsewhere](https://github.com/kou1okada/apt-cyg/blob/master/other_forks.md).
-Of course, you can also use the official GUI program `setup(-x86).exe` to install the dependencies.
+Of course, you can also use the official GUI program `setup-x86_64.exe` to install the dependencies.

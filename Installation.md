@@ -57,7 +57,7 @@ sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel
 - Cygwin (with apt-cyg<sup>[1](#myfootnote-apt-cyg)</sup>)
 ```
 apt-cyg update
-apt-cyg install gcc-g++ libgmp-devel make ruby zlib-devel
+apt-cyg install gcc-g++ libgmp-devel make ruby ruby-test-unit zlib-devel
 ```
 Source distributions of stable versions of FORM can be found in the
 [Releases](https://github.com/vermaseren/form/releases) page as

@@ -2,7 +2,15 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 # Changelog - FORM (Unreleased)
 
+### Changes
+
+- `Format Mathematica` now writes parentheses around dot products
+  ([#472](https://github.com/vermaseren/form/pull/472)).
+
 ### Fixed
+
+- Fixed `ModuleOption` to correctly parse `PolyFun f` or `PolyRatFun f`
+  ([#473](https://github.com/vermaseren/form/issues/473)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([ef56e9e](https://github.com/vermaseren/form/commit/ef56e9e77b1e6563593eb9b98bcc3f08c05d13fc)).

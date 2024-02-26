@@ -4,14 +4,20 @@ This page describes changes in the repository after the [[latest release|Release
 
 ### Changes
 
+- `Format Mathematica` now writes parentheses around dot products
+  ([#472](https://github.com/vermaseren/form/pull/472)).
+
 - Many changes (TODO: demystify them).
 
 ### Added
 
 - Partially implemented `#continuedo`
-  ([#433](https://github.com/vermaseren/form/pull/443)).
+  ([#443](https://github.com/vermaseren/form/pull/443)).
 
 ### Fixed
+
+- Fixed `ModuleOption` to correctly parse `PolyFun f` or `PolyRatFun f`
+  ([#473](https://github.com/vermaseren/form/issues/473)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).

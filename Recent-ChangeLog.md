@@ -25,7 +25,7 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed a memory error caused by an array index being out of bounds when printing an empty set by `On names`/`On codes`
   ([#487](https://github.com/vermaseren/form/issues/487)).
 
-- Fixed a memory error in `RemoveSpectator` after making holes in the spectator array.
+- Fixed a memory error in `RemoveSpectator` after making holes in the spectator array
   ([#488](https://github.com/vermaseren/form/issues/488)).
 
 - Fixed typos in error messages for the `#breakdo` instruction

@@ -19,6 +19,15 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed `ModuleOption` to correctly parse `PolyFun f` or `PolyRatFun f`
   ([#473](https://github.com/vermaseren/form/issues/473)).
 
+- Fixed a memory error caused by workspace overflow during optimization
+  ([#481](https://github.com/vermaseren/form/issues/481)).
+
+- Fixed a memory error caused by an array index being out of bounds when printing an empty set by `On names`/`On codes`
+  ([#487](https://github.com/vermaseren/form/issues/487)).
+
+- Fixed a memory error in `RemoveSpectator` after making holes in the spectator array.
+  ([#488](https://github.com/vermaseren/form/issues/488)).
+
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).
 

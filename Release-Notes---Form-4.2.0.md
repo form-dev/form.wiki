@@ -288,6 +288,8 @@ Storage for spectator terms.
   ([1e6bfda](https://github.com/vermaseren/form/commit/1e6bfda1ac111b671c7d796dcbda82b4ffd8898f?w=1))
 - Fixed the compiler to correctly recognize `!<vector or set>` option of the `ToTensor` statement
   ([e9643be](https://github.com/vermaseren/form/commit/e9643bee55bf1ccdae962c859787b376b7363019?w=1))
+- Fixed a silent crash due to workspace overflow in function pattern matching
+  ([a8b0f2d](https://github.com/vermaseren/form/commit/a8b0f2d37b24fc528ab87c05ad62713faf0a5cc6?w=1))
 - Fixed memory bugs at the startup that gave unreasonable crashes in some circumstances
   ([9b58d87](https://github.com/vermaseren/form/commit/9b58d877c2103748c26db3b7e2d1bafda356ff5f?w=1))
 - Fixed build errors and improved portability

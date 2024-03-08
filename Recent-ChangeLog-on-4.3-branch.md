@@ -4,8 +4,27 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 ### Changes
 
-- `Format Mathematica` now writes parentheses around dot products
-  ([#472](https://github.com/vermaseren/form/pull/472)).
+- `Format Mathematica` now encloses dot products
+  ([#472](https://github.com/vermaseren/form/pull/472))
+  as well as entire expressions
+  ([#491](https://github.com/vermaseren/form/pull/491))
+  in parentheses. Example:
+  ```form
+  V p,q;
+  L F = (1 + p.q)^3;
+  Format Mathematica;
+  P +s;
+  .end
+  ```
+  ```
+     F = (
+         + 1
+         + 3*(p.q)
+         + 3*(p.q)^2
+         + (p.q)^3
+        );
+  ```
+  This change avoids problems caused by differences in the syntax of FORM and Mathematica.
 
 ### Fixed
 

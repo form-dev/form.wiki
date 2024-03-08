@@ -32,7 +32,7 @@ This page describes changes in the repository after the [[latest release|Release
          + (p.q)^3
         );
   ```
-  This change avoids problems caused by differences in the syntax of FORM and Mathematica.
+  This change avoids problems caused by syntax differences between FORM and Mathematica.
 
 ### Fixed
 

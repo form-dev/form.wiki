@@ -2,13 +2,21 @@ This page describes changes in the repository after the [[latest release|Release
 
 # Changelog - FORM (Unreleased)
 
-### Changes
+### Added
+
+- Many changes (TODO: demystify them).
+
+- Partially implemented `#continuedo`
+  ([#443](https://github.com/vermaseren/form/pull/443)).
+
+### Changed
 
 - `Format Mathematica` now encloses dot products
   ([#472](https://github.com/vermaseren/form/pull/472))
   as well as entire expressions
   ([#491](https://github.com/vermaseren/form/pull/491))
   in parentheses. Example:
+  
   ```form
   V p,q;
   L F = (1 + p.q)^3;
@@ -25,13 +33,6 @@ This page describes changes in the repository after the [[latest release|Release
         );
   ```
   This change avoids problems caused by differences in the syntax of FORM and Mathematica.
-
-- Many changes (TODO: demystify them).
-
-### Added
-
-- Partially implemented `#continuedo`
-  ([#443](https://github.com/vermaseren/form/pull/443)).
 
 ### Fixed
 

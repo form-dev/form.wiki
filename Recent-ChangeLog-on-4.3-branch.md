@@ -2,7 +2,7 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 # Changelog - FORM (Unreleased)
 
-### Changes
+### Changed
 
 - `Format Mathematica` now encloses dot products
   ([#472](https://github.com/vermaseren/form/pull/472))

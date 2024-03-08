@@ -25,7 +25,7 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
          + (p.q)^3
         );
   ```
-  This change avoids problems caused by differences in the syntax of FORM and Mathematica.
+  This change avoids problems caused by syntax differences between FORM and Mathematica.
 
 ### Fixed
 

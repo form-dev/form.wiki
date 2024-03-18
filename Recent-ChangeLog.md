@@ -42,11 +42,20 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed a memory error caused by workspace overflow during optimization
   ([#481](https://github.com/vermaseren/form/issues/481)).
 
+- Fixed `PolyRatFun` bugs due to an incorrect clean flag
+  ([#482](https://github.com/vermaseren/form/pull/482)).
+
 - Fixed a memory error caused by an array index being out of bounds when printing an empty set by `On names`/`On codes`
   ([#487](https://github.com/vermaseren/form/issues/487)).
 
 - Fixed a memory error in `RemoveSpectator` after making holes in the spectator array
   ([#488](https://github.com/vermaseren/form/issues/488)).
+
+- Fixed crashes in pattern matching when argument wildcards match with more than 8191 arguments
+  ([#490](https://github.com/vermaseren/form/pull/490)).
+
+- Fixed data races in TFORM thread statistics
+  ([#493](https://github.com/vermaseren/form/pull/493)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).

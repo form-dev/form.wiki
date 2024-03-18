@@ -4,7 +4,7 @@ This page describes changes in the repository after the [[latest release|Release
 
 ### Added
 
-- Many changes (TODO: demystify them).
+- Many changes, e.g., diagram generation and floating point numbers (TODO: demystify them).
 
 - Partially implemented `#continuedo`
   ([#443](https://github.com/vermaseren/form/pull/443)).

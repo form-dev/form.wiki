@@ -27,6 +27,9 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
   ```
   This change avoids problems caused by syntax differences between FORM and Mathematica.
 
+- Print a warning when saving expressions with too-long names (over 16 characters), which are truncated in .sav files
+  ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503)).
+
 ### Fixed
 
 - Fixed `ModuleOption` to correctly parse `PolyFun f` or `PolyRatFun f`
@@ -49,6 +52,9 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 - Fixed data races in TFORM thread statistics
   ([#493](https://github.com/vermaseren/form/pull/493)).
+
+- Fixed a freeze bug in parsing complex conjugate operators 
+  ([#502](https://github.com/vermaseren/form/pull/502)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([ef56e9e](https://github.com/vermaseren/form/commit/ef56e9e77b1e6563593eb9b98bcc3f08c05d13fc)).

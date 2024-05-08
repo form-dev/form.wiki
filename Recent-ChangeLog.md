@@ -66,5 +66,8 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed a freeze bug in parsing complex conjugate operators 
   ([#502](https://github.com/vermaseren/form/pull/502)).
 
+- Fixed a memory leak in `MakeInteger` associated with handling terms with multiple instances of target functions, which has been present since version 4.2.0
+  ([#509](https://github.com/vermaseren/form/pull/509)).
+
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).

@@ -98,11 +98,17 @@ The configuration is as follows:
 
 # C/C++
 
+At a minimum, the following extension is needed:
+
 - [C/C++](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools) (`ms-vscode.cpptools`)
 
-<!--
+However, to avoid seeing the pop-up message
+
+> Do you want to install the recommended 'C/C++ Extension Pack' extension from Microsoft for the C language?
+
+every time you launch VS Code and open a C file for the first time after starting, you may install the following recommended extension:
+
 - [C/C++ Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack) (`ms-vscode.cpptools-extension-pack`)
--->
 
 [Intellisense](https://code.visualstudio.com/docs/editor/intellisense) configuration is as follows. Note that some POSIX symbols require that `_POSIX_C_SOURCE` is properly defined (e.g., [`pthread_rwlock_t`](https://github.com/microsoft/vscode-cpptools/issues/3547)).
 

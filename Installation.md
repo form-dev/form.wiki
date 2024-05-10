@@ -44,20 +44,20 @@ All of them can be installed by:
 - Debian or Ubuntu
 ```
 sudo apt-get update
-sudo apt-get install build-essential libgmp-dev ruby zlib1g-dev
+sudo apt-get install build-essential libgmp-dev ruby zlib1g-dev  # add libmpfr-dev for 5.0beta
 ```
 - Fedora
 ```
-sudo dnf install gcc-c++ gmp-devel make ruby rubygem-test-unit zlib-devel
+sudo dnf install gcc-c++ gmp-devel make ruby rubygem-test-unit zlib-devel  # add mpfr-devel for 5.0beta
 ```
 - CentOS
 ```
-sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel
+sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel  # add mpfr-devel for 5.0beta
 ```
 - Cygwin (with apt-cyg<sup>[1](#myfootnote-apt-cyg)</sup>)
 ```
 apt-cyg update
-apt-cyg install gcc-g++ libgmp-devel make ruby ruby-test-unit zlib-devel
+apt-cyg install gcc-g++ libgmp-devel make ruby ruby-test-unit zlib-devel  # add libmpfr-devel for 5.0beta
 ```
 Source distributions of stable versions of FORM can be found in the
 [Releases](https://github.com/vermaseren/form/releases) page as

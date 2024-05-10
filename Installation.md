@@ -44,20 +44,20 @@ All of them can be installed by:
 - Debian or Ubuntu
 ```
 sudo apt-get update
-sudo apt-get install build-essential libgmp-dev ruby zlib1g-dev  # add libmpfr-dev for 5.0beta
+sudo apt-get install build-essential libgmp-dev ruby zlib1g-dev
 ```
 - Fedora
 ```
-sudo dnf install gcc-c++ gmp-devel make ruby rubygem-test-unit zlib-devel  # add mpfr-devel for 5.0beta
+sudo dnf install gcc-c++ gmp-devel make ruby rubygem-test-unit zlib-devel
 ```
 - CentOS
 ```
-sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel  # add mpfr-devel for 5.0beta
+sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel
 ```
 - Cygwin (with apt-cyg<sup>[1](#myfootnote-apt-cyg)</sup>)
 ```
 apt-cyg update
-apt-cyg install gcc-g++ libgmp-devel make ruby ruby-test-unit zlib-devel  # add libmpfr-devel for 5.0beta
+apt-cyg install gcc-g++ libgmp-devel make ruby ruby-test-unit zlib-devel
 ```
 Source distributions of stable versions of FORM can be found in the
 [Releases](https://github.com/vermaseren/form/releases) page as
@@ -91,22 +91,23 @@ If you are not satisfied with a release version for some reason, you can
 build FORM from the development repository. This requires additional
 software: [Git](https://git-scm.com/) and
 [Autoconf](https://www.gnu.org/software/autoconf/)/[Automake](https://www.gnu.org/software/automake/).
+Note that the current source repository, as version 5.0beta, also requires [GNU MPFR](https://www.mpfr.org/).
 They can be installed by, in addition to the packages shown in the previous section:
 - Debian or Ubuntu
 ```
-sudo apt-get install automake git
+sudo apt-get install automake git  # add libmpfr-dev for 5.0beta
 ```
 - Fedora
 ```
-sudo dnf install automake git
+sudo dnf install automake git  # add mpfr-devel for 5.0beta
 ```
 - CentOS
 ```
-sudo yum install automake git
+sudo yum install automake git  # add mpfr-devel for 5.0beta
 ```
 - Cygwin (with apt-cyg)
 ```
-apt-cyg install automake git
+apt-cyg install automake git  # add libmpfr-devel for 5.0beta
 ```
 Then, you can clone the repository by
 ```

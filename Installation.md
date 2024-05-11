@@ -124,6 +124,16 @@ make check
 sudo make install
 ```
 
+
+## Brewed libraries
+
+If you want to link the GMP and MPFR installed via [Homebrew](https://brew.sh/), you may need to specify their installation paths during the configuration step:
+
+```
+./configure --with-gmp=$(brew --prefix gmp) --with-mpfr=$(brew --prefix mpfr)
+```
+
+
 ## Continuous integration
 
 A GitHub Action ([setup-form](https://github.com/marketplace/actions/set-up-form)) is available.

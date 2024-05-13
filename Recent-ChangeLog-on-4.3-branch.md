@@ -59,5 +59,8 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 - Fixed a memory leak in the `MakeInteger` statement associated with handling terms with multiple instances of target functions, which has been present since version 4.2.0
   ([#509](https://github.com/vermaseren/form/pull/509)).
 
+- Fixed bugs in `transform` that caused crashes for `mulargs` when the result size was large
+  ([#516](https://github.com/vermaseren/form/pull/516)).
+
 - Fixed typos in error messages for the `#breakdo` instruction
   ([ef56e9e](https://github.com/vermaseren/form/commit/ef56e9e77b1e6563593eb9b98bcc3f08c05d13fc)).

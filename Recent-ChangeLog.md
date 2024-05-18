@@ -69,8 +69,11 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed a memory leak in the `MakeInteger` statement associated with handling terms with multiple instances of target functions, which has been present since version 4.2.0
   ([#509](https://github.com/vermaseren/form/pull/509)).
 
-- Fixed bugs in `transform` that caused crashes for `mulargs` when the result size was large
+- Fixed bugs in `Transform` that caused crashes for `mulargs` when the result size was large
   ([#516](https://github.com/vermaseren/form/pull/516)).
+
+- Fixed bugs that led to crashes/nonsense results in TFORM with `PolyRatFun`
+  ([#517](https://github.com/vermaseren/form/pull/517)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).

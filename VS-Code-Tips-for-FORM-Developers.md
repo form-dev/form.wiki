@@ -19,7 +19,7 @@ popd
 The following commands configure Git to ignore the workspace settings:
 
 ```bash
-mkdir .vscode
+mkdir -p .vscode
 echo '*' >.vscode/.gitignore
 ```
 

@@ -96,6 +96,12 @@ The configuration is as follows:
 }
 ```
 
+# Whitespaces
+
+Because the FORM source code contains intentional trailing whitespaces in some places, the following plugin to display them can be useful:
+
+- [Trailing Spaces](https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces) (`shardulm94.trailing-spaces`)
+
 # C/C++
 
 At a minimum, the following extension is needed:
@@ -301,12 +307,6 @@ every time you launch VS Code and open a C file for the first time after startin
     ]
 }
 ```
-
-# Whitespaces
-
-Because the FORM source code contains intentional trailing whitespaces in some places, the following plugin to display them can be useful:
-
-- [Trailing Spaces](https://marketplace.visualstudio.com/items?itemName=shardulm94.trailing-spaces) (`shardulm94.trailing-spaces`)
 
 # FORM
 

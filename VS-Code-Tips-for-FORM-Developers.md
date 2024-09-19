@@ -25,7 +25,7 @@ echo '*' >.vscode/.gitignore
 
 # Basic Editor Settings
 
-VS Code's [auto-formatter](https://code.visualstudio.com/docs/editor/codebasics#_formatting) is useful, so you may have it enabled globally. However, because the FORM source code is written in somewhat unique coding style, applying the formatter leads to massive changes that you do not desire. If this is the case, you need to turn it off in your workspace settings. Moreover, whitespaces and end-of-line settings should be adjusted for the the FORM source code.
+VS Code's [auto-formatter](https://code.visualstudio.com/docs/editor/codebasics#_formatting) is useful, so you may have it enabled globally. However, because the FORM source code is written in somewhat unique coding style, applying the formatter leads to massive changes that you do not desire. If this is the case, you need to turn it off in your workspace settings. Moreover, whitespaces and end-of-line settings should be adjusted for the FORM source code.
 
 `.vscode/settings.json`:
 ```json

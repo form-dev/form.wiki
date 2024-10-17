@@ -2,7 +2,7 @@ This page describes changes in the repository after the [[latest release|Release
 
 # Changelog - FORM (Unreleased)
 
-(As of 22 May 2024)
+(As of 16 October 2024)
 
 ### Added
 
@@ -40,7 +40,7 @@ This page describes changes in the repository after the [[latest release|Release
   This change avoids problems caused by syntax differences between FORM and Mathematica.
 
 - Print a warning when saving expressions with too-long names (over 16 characters), which are truncated in .sav files
-  ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503)).
+  ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503), [#555](https://github.com/vermaseren/form/pull/555)).
 
 ### Fixed
 
@@ -60,7 +60,7 @@ This page describes changes in the repository after the [[latest release|Release
   ([#488](https://github.com/vermaseren/form/issues/488)).
 
 - Fixed crashes in pattern matching when argument wildcards match with more than 8191 arguments
-  ([#490](https://github.com/vermaseren/form/pull/490)).
+  ([#490](https://github.com/vermaseren/form/pull/490), [#519](https://github.com/vermaseren/form/pull/519)).
 
 - Fixed data races in TFORM thread statistics
   ([#493](https://github.com/vermaseren/form/pull/493)).

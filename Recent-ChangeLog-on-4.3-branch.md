@@ -2,7 +2,7 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 # Changelog - FORM (Unreleased)
 
-(As of 16 October 2024)
+(As of 11 November 2024)
 
 ### Changed
 
@@ -69,6 +69,12 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 - Fixed bugs that led to crashes/nonsense results in TFORM with `PolyRatFun`
   ([#517](https://github.com/vermaseren/form/pull/517)).
+
+- Fixed bugs in `FactArg` that caused crashes when the argument to be factorised or one of the resulting factors was large
+  ([#565](https://github.com/vermaseren/form/pull/565)).
+
+- Fixed bugs in `PolyRatFun` that allowed the use of non-symbols (such as vectors, indices and functions) in rational functions, resulting in incorrect results.
+  ([#570](https://github.com/vermaseren/form/pull/570)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([ef56e9e](https://github.com/vermaseren/form/commit/ef56e9e77b1e6563593eb9b98bcc3f08c05d13fc)).

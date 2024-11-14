@@ -2,7 +2,7 @@ This page describes changes in the repository after the [[latest release|Release
 
 # Changelog - FORM (Unreleased)
 
-(As of 11 November 2024)
+(As of 13 November 2024)
 
 ### Added
 
@@ -80,7 +80,10 @@ This page describes changes in the repository after the [[latest release|Release
 - Fixed bugs that led to crashes/nonsense results in TFORM with `PolyRatFun`
   ([#517](https://github.com/vermaseren/form/pull/517)).
 
-- Fixed bugs in `FactArg` that caused crashes when the argument to be factorised or one of the resulting factors was large
+- Fixed workspace-related issues that caused failures during output optimization with large expressions.
+  ([#535](https://github.com/vermaseren/form/pull/535)).
+
+- Fixed bugs in `FactArg` that caused crashes when the argument to be factorized or one of the resulting factors was large
   ([#565](https://github.com/vermaseren/form/pull/565)).
 
 - Fixed bugs in `PolyRatFun` that allowed the use of non-symbols (such as vectors, indices and functions) in rational functions, resulting in incorrect results.

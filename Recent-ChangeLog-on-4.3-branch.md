@@ -70,13 +70,13 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 - Fixed bugs that led to crashes/nonsense results in TFORM with `PolyRatFun`
   ([#517](https://github.com/vermaseren/form/pull/517)).
 
-- Fixed workspace-related issues that caused failures during output optimization with large expressions.
+- Fixed workspace-related issues that caused failures during output optimization with large expressions
   ([#535](https://github.com/vermaseren/form/pull/535)).
 
 - Fixed bugs in `FactArg` that caused crashes when the argument to be factorized or one of the resulting factors was large
   ([#565](https://github.com/vermaseren/form/pull/565)).
 
-- Fixed bugs in `PolyRatFun` that allowed the use of non-symbols (such as vectors, indices and functions) in rational functions, resulting in incorrect results.
+- Fixed bugs in `PolyRatFun` that allowed the use of non-symbols (such as vectors, indices and functions) in rational functions, resulting in incorrect results
   ([#570](https://github.com/vermaseren/form/pull/570)).
 
 - Fixed typos in error messages for the `#breakdo` instruction

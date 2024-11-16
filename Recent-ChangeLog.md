@@ -1,8 +1,8 @@
 This page describes changes in the repository after the [[latest release|Release-Notes-FORM-4.3.1]]. The format is more or less the same as [Keep a Changelog](https://keepachangelog.com/). It will be occasionally updated. See also the [full git logs](https://github.com/vermaseren/form/compare/v4.3.1...master).
 
-# Changelog - FORM (Unreleased)
+## Changelog - FORM (Unreleased)
 
-(As of 13 November 2024)
+(As of 15 November 2024)
 
 ### Added
 
@@ -42,6 +42,12 @@ This page describes changes in the repository after the [[latest release|Release
 - Print a warning when saving expressions with too-long names (over 16 characters), which are truncated in .sav files
   ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503), [#555](https://github.com/vermaseren/form/pull/555)).
 
+- Improved memory allocation for sorting buffers by splitting a large single memory allocation into smaller, individual allocations
+  ([#529](https://github.com/vermaseren/form/pull/529)).
+  This change is intended to ease buffer overrun detection.
+  Unused memory was identified and removed, reducing memory usage (typically 16 MB for sequential FORM and 24 MB per thread for TFORM).
+  The default values for the 3 setup parameters `SubLargeSize`, `SubSmallExtension` and `SubSmallSize` have been updated.
+
 ### Fixed
 
 - Fixed `ModuleOption` to correctly parse `PolyFun f` or `PolyRatFun f`
@@ -79,6 +85,9 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Fixed bugs that led to crashes/nonsense results in TFORM with `PolyRatFun`
   ([#517](https://github.com/vermaseren/form/pull/517)).
+
+- Fixed a bug in ParFORM where the `redefine` statement failed to handle multiple expressions correctly
+  ([#530](https://github.com/vermaseren/form/pull/530)).
 
 - Fixed workspace-related issues that caused failures during output optimization with large expressions
   ([#535](https://github.com/vermaseren/form/pull/535)).

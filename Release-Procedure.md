@@ -23,7 +23,7 @@ The page title should be like `Release Notes FORM X.Y.Z` (e.g., `Release Notes F
   - `PRODUCTIONDATE`: Specifies the release date, used as a fallback for `__DATE__`.
   - `BETAVERSION`: Defined for beta versions. Should be undefined in official releases.
 
-  Note there is no `PATCHVERSION` variable.
+  Note that there is no `PATCHVERSION` variable.
 
 - The source files include a copyright notice.
   Ensure the copyright year is updated.

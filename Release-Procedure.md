@@ -1,6 +1,6 @@
 The steps for creating a new release are outlined below.
 
-### 1. Check for errors on the last CI Run
+### 1. Check for errors on the last CI run
 
 Ensure that all jobs in
 [the CI pipeline for the latest commit](https://github.com/vermaseren/form/actions?query=branch%3Amaster)

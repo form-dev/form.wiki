@@ -12,7 +12,7 @@ All user-visible changes, bug fixes and performance improvements must be documen
 in the Release Notes on [the FORM wiki](https://github.com/vermaseren/form/wiki).
 The page title should be like `Release Notes FORM X.Y.Z` (e.g., `Release Notes FORM 4.3.1`).
 
-### 3. Update version number and date in source code
+### 3. Update the version number and date in the source code
 
 - `sources/form3.h` contains version and date information that is typically unused
   but serves as a fallback when non-standard build methods are employed.

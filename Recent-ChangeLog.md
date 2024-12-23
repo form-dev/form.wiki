@@ -41,7 +41,7 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
   ```
   This change avoids problems caused by syntax differences between FORM and Mathematica.
 
-- Print a warning when saving expressions with too-long names (over 16 characters), which are truncated in .sav files
+- FORM now warns when saving expressions with too-long names (over 16 characters), which are truncated in .sav files
   ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503), [#555](https://github.com/vermaseren/form/pull/555)).
 
 - Improved memory allocation for sorting buffers by splitting a large single memory allocation into smaller, individual allocations
@@ -49,6 +49,9 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
   This change is intended to ease buffer overrun detection.
   Unused memory was identified and removed, reducing memory usage (typically 16 MB for sequential FORM and 24 MB per thread for TFORM).
   The default values for the 3 setup parameters `SubLargeSize`, `SubSmallExtension` and `SubSmallSize` have been updated.
+
+- In the debug build, FORM now warns when any sort buffer sizes are altered
+  ([#529](https://github.com/vermaseren/form/pull/529), [#590](https://github.com/vermaseren/form/pull/590)).
 
 ### Fixed
 

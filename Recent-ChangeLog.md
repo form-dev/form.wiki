@@ -2,7 +2,7 @@ This page describes changes in the repository after the [[latest release|Release
 
 ## Changelog - FORM (Unreleased)
 
-(As of 27 November 2024)
+(As of 29 November 2024)
 
 ### Added
 
@@ -117,6 +117,9 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - Fixed `isnumerical` in the `#if` instruction
   ([#586](https://github.com/vermaseren/form/pull/586)).
+
+- Fixed rare crashes that occur when loading save files
+  ([#594](https://github.com/vermaseren/form/pull/594)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).

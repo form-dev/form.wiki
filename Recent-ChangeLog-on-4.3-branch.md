@@ -2,7 +2,7 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 ## Changelog - FORM (Unreleased)
 
-(As of 29 November 2024)
+(As of 10 December 2024)
 
 ### Changed
 
@@ -100,8 +100,18 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 - Fixed bugs in `PolyRatFun` that allowed the use of non-symbols (such as vectors, indices and functions) in rational functions, resulting in incorrect results
   ([#570](https://github.com/vermaseren/form/pull/570)).
 
+- Fixed wrong signs caused by pattern matching with negative vectors
+  ([#583](https://github.com/vermaseren/form/pull/583)).
+  This bug has been present since version 4.2.0.
+
 - Fixed `isnumerical` in the `#if` instruction
   ([#586](https://github.com/vermaseren/form/pull/586)).
+
+- Fixed crashes that occur with `Off Compress`
+  ([#592](https://github.com/vermaseren/form/pull/592)).
+
+- Fixed a bug that caused crashes during compression when built without zlib
+  ([#593](https://github.com/vermaseren/form/pull/593)).
 
 - Fixed rare crashes that occur when loading save files
   ([#594](https://github.com/vermaseren/form/pull/594)).

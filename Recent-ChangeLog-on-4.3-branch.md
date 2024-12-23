@@ -29,7 +29,7 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
   ```
   This change avoids problems caused by syntax differences between FORM and Mathematica.
 
-- FORM now warns when saving expressions with too-long names (over 16 characters), which are truncated in .sav files
+- FORM now warns when saving expressions with too-long names (over 16 characters), which are truncated in save files
   ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503), [#555](https://github.com/vermaseren/form/pull/555)).
 
 - FORM now tries to create the sort file at startup to validate `TempSortDir`

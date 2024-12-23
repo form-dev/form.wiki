@@ -2,7 +2,7 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 ## Changelog - FORM (Unreleased)
 
-(As of 15 November 2024)
+(As of 27 November 2024)
 
 ### Changed
 
@@ -31,6 +31,9 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 - FORM now warns when saving expressions with too-long names (over 16 characters), which are truncated in .sav files
   ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503), [#555](https://github.com/vermaseren/form/pull/555)).
+
+- FORM now tries to create the sort file at startup to validate `TempSortDir`
+  ([#527](https://github.com/vermaseren/form/pull/527)).
 
 - Improved memory allocation for sorting buffers by splitting a large single memory allocation into smaller, individual allocations
   ([#529](https://github.com/vermaseren/form/pull/529)).
@@ -70,6 +73,12 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 - Fixed a memory leak in the `MakeInteger` statement associated with handling terms with multiple instances of target functions, which has been present since version 4.2.0
   ([#509](https://github.com/vermaseren/form/pull/509)).
 
+- Fixed incorrect error reporting for buffer overflows in `SubSmallExtension`
+  ([#513](https://github.com/vermaseren/form/issues/513)).
+
+- Fixed a bug that could result in termination due to "too small SmallExtension" even when `SmallExtension` had available space
+  ([#513](https://github.com/vermaseren/form/issues/513)).
+
 - Fixed possible buffer shortages in sorting function arguments and dollar variables
   ([#515](https://github.com/vermaseren/form/pull/515)).
 
@@ -90,6 +99,9 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 - Fixed bugs in `PolyRatFun` that allowed the use of non-symbols (such as vectors, indices and functions) in rational functions, resulting in incorrect results
   ([#570](https://github.com/vermaseren/form/pull/570)).
+
+- Fixed `isnumerical` in the `#if` instruction
+  ([#586](https://github.com/vermaseren/form/pull/586)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([ef56e9e](https://github.com/vermaseren/form/commit/ef56e9e77b1e6563593eb9b98bcc3f08c05d13fc)).

@@ -14,6 +14,8 @@ This page describes changes in the repository after the [[latest release|Release
 - Partially implemented `#continuedo`
   ([#443](https://github.com/vermaseren/form/pull/443)).
 
+The following changes and fixes have also been [backported to the 4.3 branch](https://github.com/vermaseren/form/wiki/Recent-ChangeLog-on-4.3-branch).
+
 ### Changed
 
 - `Format Mathematica` now encloses dot products

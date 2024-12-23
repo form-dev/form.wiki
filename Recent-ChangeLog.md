@@ -2,7 +2,7 @@ This page describes changes in the repository after the [[latest release|Release
 
 ## Changelog - FORM (Unreleased)
 
-(As of 15 November 2024)
+(As of 27 November 2024)
 
 ### Added
 
@@ -13,6 +13,9 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Partially implemented `#continuedo`
   ([#443](https://github.com/vermaseren/form/pull/443)).
+
+- `On SortReallocate` and `#SortReallocate` to control the reallocation of the sort buffer at the end of modules
+  ([#537](https://github.com/vermaseren/form/pull/537)).
 
 The following changes and fixes have also been [backported to the 4.3 branch](https://github.com/vermaseren/form/wiki/Recent-ChangeLog-on-4.3-branch).
 
@@ -43,6 +46,9 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - FORM now warns when saving expressions with too-long names (over 16 characters), which are truncated in .sav files
   ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503), [#555](https://github.com/vermaseren/form/pull/555)).
+
+- FORM now tries to create the sort file at startup to validate `TempSortDir`
+  ([#527](https://github.com/vermaseren/form/pull/527)).
 
 - Improved memory allocation for sorting buffers by splitting a large single memory allocation into smaller, individual allocations
   ([#529](https://github.com/vermaseren/form/pull/529)).
@@ -82,6 +88,12 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 - Fixed a memory leak in the `MakeInteger` statement associated with handling terms with multiple instances of target functions, which has been present since version 4.2.0
   ([#509](https://github.com/vermaseren/form/pull/509)).
 
+- Fixed incorrect error reporting for buffer overflows in `SubSmallExtension`
+  ([#513](https://github.com/vermaseren/form/issues/513)).
+
+- Fixed a bug that could result in termination due to "too small SmallExtension" even when `SmallExtension` had available space
+  ([#513](https://github.com/vermaseren/form/issues/513)).
+
 - Fixed possible buffer shortages in sorting function arguments and dollar variables
   ([#515](https://github.com/vermaseren/form/pull/515)).
 
@@ -102,6 +114,9 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - Fixed bugs in `PolyRatFun` that allowed the use of non-symbols (such as vectors, indices and functions) in rational functions, resulting in incorrect results
   ([#570](https://github.com/vermaseren/form/pull/570)).
+
+- Fixed `isnumerical` in the `#if` instruction
+  ([#586](https://github.com/vermaseren/form/pull/586)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).

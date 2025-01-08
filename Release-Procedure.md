@@ -41,6 +41,8 @@ Create a Git tag and push it to the repository. Use the following format for the
 - `vX.Y.Z` (e.g., `v4.3.1`) for official releases.
 - `vX.Y.Z-beta.N` (e.g., `v5.0.0-beta.1`) for beta releases.
 
+Note that the build system relies on these version tags to set the software version.
+
 ### 5. Edit GitHub Releases
 
 Pushing the version tag should trigger the CI pipeline to create a new release in

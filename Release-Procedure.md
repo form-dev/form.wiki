@@ -10,7 +10,7 @@ have completed successfully without any failures.
 
 All user-visible changes, bug fixes and performance improvements must be documented
 in the Release Notes on [the FORM wiki](https://github.com/vermaseren/form/wiki).
-The page title should be like `Release Notes FORM X.Y.Z` (e.g., `Release Notes FORM 4.3.1`).
+The page title should be like `Release Notes FORM X.Y.Z` (e.g., `Release Notes FORM 4.3.1`, which corresponds to the URL `https://github.com/vermaseren/form/wiki/Release-Notes-FORM-4.3.1`).
 
 ### 3. Update the version number and date in the source code
 

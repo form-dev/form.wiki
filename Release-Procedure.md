@@ -6,6 +6,8 @@ Ensure that all jobs in
 [the CI pipeline for the latest commit](https://github.com/vermaseren/form/actions?query=branch%3Amaster)
 have completed successfully without any failures.
 
+Note: Build and test failures in the native Windows build within the `Deploy` workflow are currently ignored. To guarantee that Windows binaries are included in the final distribution, we need to check that the build and tests pass.
+
 ### 2. Create Release Notes
 
 All user-visible changes, bug fixes and performance improvements must be documented

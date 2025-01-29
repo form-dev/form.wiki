@@ -17,6 +17,8 @@ This page describes changes in the repository after the [[latest release|Release
 - `On SortReallocate` and `#SortReallocate` to control the reallocation of the sort buffer at the end of modules
   ([#537](https://github.com/vermaseren/form/pull/537)).
 
+***
+
 The following changes and fixes have also been [backported to the 4.3 branch](https://github.com/vermaseren/form/wiki/Recent-ChangeLog-on-4.3-branch).
 
 ### Changed

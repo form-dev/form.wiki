@@ -47,7 +47,9 @@ Note that the build system relies on these version tags to set the software vers
 
 ### 5. Edit GitHub Releases
 
-Pushing the version tag should trigger the CI pipeline to create a new release in
-[the GitHub Releases](https://github.com/vermaseren/form/releases),
-including uploading assets. 
+Pushing the version tag should trigger the CI pipeline to create a new release on
+[GitHub Releases](https://github.com/vermaseren/form/releases),
+including asset uploads.
 Edit it as necessary.
+
+If assets are not uploaded correctly for some reason, upload them manually.

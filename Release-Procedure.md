@@ -3,7 +3,7 @@ The steps for creating a new release are outlined below.
 ### 1. Check for errors on the last CI run
 
 Ensure that all jobs in
-[the CI pipeline for the latest commit](https://github.com/vermaseren/form/actions?query=branch%3Amaster)
+the [CI pipeline for the latest commit](https://github.com/vermaseren/form/actions?query=branch%3Amaster)
 have completed successfully without any failures.
 
 Note: Build and test failures in the native Windows build within the `Deploy` workflow are currently ignored. To guarantee that Windows binaries are included in the final distribution, we need to check that the build and tests pass.
@@ -11,7 +11,7 @@ Note: Build and test failures in the native Windows build within the `Deploy` wo
 ### 2. Create Release Notes
 
 All user-visible changes, bug fixes and performance improvements must be documented
-in the Release Notes on [the FORM wiki](https://github.com/vermaseren/form/wiki).
+in the Release Notes on the [FORM wiki](https://github.com/vermaseren/form/wiki).
 The page title should be like `Release Notes FORM X.Y.Z` (e.g., `Release Notes FORM 4.3.1`, which corresponds to the URL `https://github.com/vermaseren/form/wiki/Release-Notes-FORM-4.3.1`).
 
 ### 3. Update the version number and date in the source code

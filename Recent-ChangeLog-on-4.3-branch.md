@@ -44,9 +44,6 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 - In the debug build, FORM now warns when any sort buffer sizes are altered
   ([#529](https://github.com/vermaseren/form/pull/529), [#590](https://github.com/vermaseren/form/pull/590)).
 
-- FORM now switches the standard output to binary mode on Windows
-  ([#511](https://github.com/vermaseren/form/pull/511)).
-
 ### Fixed
 
 - Fixed `ModuleOption` to correctly parse `PolyFun f` or `PolyRatFun f`
@@ -75,6 +72,9 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 - Fixed a memory leak in the `MakeInteger` statement associated with handling terms with multiple instances of target functions, which has been present since version 4.2.0
   ([#509](https://github.com/vermaseren/form/pull/509)).
+
+- On Windows, FORM now switches the standard output to binary mode, resolving newline character issues in the output
+  ([#511](https://github.com/vermaseren/form/pull/511)).
 
 - Fixed incorrect error reporting for buffer overflows in `SubSmallExtension`
   ([#513](https://github.com/vermaseren/form/issues/513)).

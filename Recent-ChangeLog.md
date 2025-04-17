@@ -2,7 +2,7 @@ This page describes changes in the repository after the [[latest release|Release
 
 ## Changelog - FORM (Unreleased)
 
-(As of 25 January 2025)
+(As of 7 March 2025)
 
 ### Added
 
@@ -60,6 +60,13 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - In the debug build, FORM now warns when any sort buffer sizes are altered
   ([#529](https://github.com/vermaseren/form/pull/529), [#590](https://github.com/vermaseren/form/pull/590)).
+
+- Enabled deprecation warnings by default for several features (native Windows, 32-bit systems, ParFORM and Checkpoint)
+  ([#573](https://github.com/vermaseren/form/pull/573)).
+  See also [#627](https://github.com/vermaseren/form/issues/627).
+
+- Changed Fortran output to append a floating-point suffix to integer literals exceeding `2^31-1`, which fixes issues caused by overly large integer literals when using 64-bit Fortran compilers
+  ([#584](https://github.com/vermaseren/form/pull/584)).
 
 ### Fixed
 
@@ -135,6 +142,15 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - Fixed rare crashes that occur when loading save files
   ([#594](https://github.com/vermaseren/form/pull/594)).
+
+- Fixed a sign handling bug in set element processing where `+` signs were incorrectly interpreted as unary minus operators
+  ([#601](https://github.com/vermaseren/form/pull/601)).
+
+- Fixed a crash when using an empty implicitly-declared set
+  ([#601](https://github.com/vermaseren/form/pull/601)).
+
+- Alleviated lock contention in the load balancing mechanism of TFORM
+  ([#613](https://github.com/vermaseren/form/pull/613)).
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).

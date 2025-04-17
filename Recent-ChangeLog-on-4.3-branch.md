@@ -2,7 +2,7 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 ## Changelog - FORM (Unreleased)
 
-(As of 10 December 2024)
+(As of 25 January 2025)
 
 ### Changed
 
@@ -33,7 +33,7 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
   ([#500](https://github.com/vermaseren/form/pull/500), [#503](https://github.com/vermaseren/form/pull/503), [#555](https://github.com/vermaseren/form/pull/555)).
 
 - FORM now tries to create the sort file at startup to validate `TempSortDir`
-  ([#527](https://github.com/vermaseren/form/pull/527)).
+  ([#527](https://github.com/vermaseren/form/pull/527), part of [#511](https://github.com/vermaseren/form/pull/511)).
 
 - Improved memory allocation for sorting buffers by splitting a large single memory allocation into smaller, individual allocations
   ([#529](https://github.com/vermaseren/form/pull/529)).
@@ -43,6 +43,9 @@ This page describes changes on the [4.3 branch](https://github.com/vermaseren/fo
 
 - In the debug build, FORM now warns when any sort buffer sizes are altered
   ([#529](https://github.com/vermaseren/form/pull/529), [#590](https://github.com/vermaseren/form/pull/590)).
+
+- FORM now switches the standard output to binary mode on Windows
+  ([#511](https://github.com/vermaseren/form/pull/511)).
 
 ### Fixed
 

@@ -61,7 +61,7 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 - In the debug build, FORM now warns when any sort buffer sizes are altered
   ([#529](https://github.com/vermaseren/form/pull/529), [#590](https://github.com/vermaseren/form/pull/590)).
 
-- (Windows) FORM now switches the standard output to binary mode
+- FORM now switches the standard output to binary mode on Windows
   ([#511](https://github.com/vermaseren/form/pull/511)).
 
 ### Fixed

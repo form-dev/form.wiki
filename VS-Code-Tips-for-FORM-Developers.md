@@ -126,7 +126,8 @@ every time you launch VS Code and open a C file for the first time after startin
             "name": "form",
             "includePath": [
                 "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources"
+                "${workspaceFolder}/build/sources",
+                "${workspaceFolder}/extern/zstd/zlibWrapper"
             ],
             "defines": [
                 "HAVE_CONFIG_H",
@@ -137,7 +138,8 @@ every time you launch VS Code and open a C file for the first time after startin
             "name": "vorm",
             "includePath": [
                 "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources"
+                "${workspaceFolder}/build/sources",
+                "${workspaceFolder}/extern/zstd/zlibWrapper"
             ],
             "defines": [
                 "HAVE_CONFIG_H",
@@ -149,7 +151,8 @@ every time you launch VS Code and open a C file for the first time after startin
             "name": "tform",
             "includePath": [
                 "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources"
+                "${workspaceFolder}/build/sources",
+                "${workspaceFolder}/extern/zstd/zlibWrapper"
             ],
             "defines": [
                 "HAVE_CONFIG_H",
@@ -161,7 +164,8 @@ every time you launch VS Code and open a C file for the first time after startin
             "name": "tvorm",
             "includePath": [
                 "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources"
+                "${workspaceFolder}/build/sources",
+                "${workspaceFolder}/extern/zstd/zlibWrapper"
             ],
             "defines": [
                 "HAVE_CONFIG_H",
@@ -174,7 +178,8 @@ every time you launch VS Code and open a C file for the first time after startin
             "name": "parform",
             "includePath": [
                 "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources"
+                "${workspaceFolder}/build/sources",
+                "${workspaceFolder}/extern/zstd/zlibWrapper"
             ],
             "defines": [
                 "HAVE_CONFIG_H",
@@ -188,7 +193,8 @@ every time you launch VS Code and open a C file for the first time after startin
             "name": "parvorm",
             "includePath": [
                 "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources"
+                "${workspaceFolder}/build/sources",
+                "${workspaceFolder}/extern/zstd/zlibWrapper"
             ],
             "defines": [
                 "HAVE_CONFIG_H",

@@ -348,13 +348,15 @@ every time you launch VS Code and open a C file for the first time after startin
 {
     "cSpell.allowCompoundWords": true,
     "cSpell.maxNumberOfProblems": 1000,
-    "cSpell.enableFiletypes": [
-        "automake",
-        "form",
-        "github-actions-workflow",
-        "m4",
-        "ruby"
-    ],
+    "cSpell.enabledFileTypes": {
+        "automake": true,
+        "c": true,
+        "cpp": true,
+        "form": true,
+        "github-actions-workflow": true,
+        "m4": true,
+        "ruby": true
+    },
     "cSpell.words": [
         "ARGTOARG",
         "BHEAD",

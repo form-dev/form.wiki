@@ -1,4 +1,4 @@
-Since [Visual Studio Code (VS Code)](https://code.visualstudio.com/) is [used by many people](https://survey.stackoverflow.co/2023/#most-popular-technologies-new-collab-tools), it would be helpful to introduce some useful configuration tips (i.e., [workspace settings](https://code.visualstudio.com/docs/getstarted/settings#_workspace-settings) in `.vscode/*.json`) for VS Code here.
+Since [Visual Studio Code (VS Code)](https://code.visualstudio.com/) is [used by many people](https://survey.stackoverflow.co/2025/technology#most-popular-technologies-dev-envs), it would be helpful to introduce some useful configuration tips (i.e., [workspace settings](https://code.visualstudio.com/docs/getstarted/settings#_workspace-settings) in `.vscode/*.json`) for VS Code here.
 
 For simplicity, we assume a Linux environment, the local repository is cloned from [your fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo):
 ```bash
@@ -118,72 +118,54 @@ every time you launch VS Code and open a C file for the first time after startin
 
 [Intellisense](https://code.visualstudio.com/docs/editor/intellisense) configuration is as follows. Note that some POSIX symbols require that `_POSIX_C_SOURCE` is properly defined (e.g., [`pthread_rwlock_t`](https://github.com/microsoft/vscode-cpptools/issues/3547)).
 
+`.vscode/settings.json`:
+```json
+{
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/build",
+        "${workspaceFolder}/build/sources",
+        "${workspaceFolder}/extern/zstd/zlibWrapper"
+    ],
+    "C_Cpp.default.defines": [
+        "HAVE_CONFIG_H",
+        "_POSIX_C_SOURCE=200809L"
+    ]
+}
+```
+
 `.vscode/c_cpp_properties.json`:
 ```json
 {
     "configurations": [
         {
-            "name": "form",
-            "includePath": [
-                "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources",
-                "${workspaceFolder}/extern/zstd/zlibWrapper"
-            ],
-            "defines": [
-                "HAVE_CONFIG_H",
-                "_POSIX_C_SOURCE=200809L"
-            ]
+            "name": "form"
         },
         {
             "name": "vorm",
-            "includePath": [
-                "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources",
-                "${workspaceFolder}/extern/zstd/zlibWrapper"
-            ],
+            "mergeConfigurations": true,
             "defines": [
-                "HAVE_CONFIG_H",
-                "_POSIX_C_SOURCE=200809L",
                 "DEBUGGING"
             ]
         },
         {
             "name": "tform",
-            "includePath": [
-                "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources",
-                "${workspaceFolder}/extern/zstd/zlibWrapper"
-            ],
+            "mergeConfigurations": true,
             "defines": [
-                "HAVE_CONFIG_H",
-                "_POSIX_C_SOURCE=200809L",
                 "WITHPTHREADS"
             ]
         },
         {
             "name": "tvorm",
-            "includePath": [
-                "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources",
-                "${workspaceFolder}/extern/zstd/zlibWrapper"
-            ],
+            "mergeConfigurations": true,
             "defines": [
-                "HAVE_CONFIG_H",
-                "_POSIX_C_SOURCE=200809L",
                 "WITHPTHREADS",
                 "DEBUGGING"
             ]
         },
         {
             "name": "parform",
-            "includePath": [
-                "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources",
-                "${workspaceFolder}/extern/zstd/zlibWrapper"
-            ],
+            "mergeConfigurations": true,
             "defines": [
-                "HAVE_CONFIG_H",
-                "_POSIX_C_SOURCE=200809L",
                 "WITHMPI",
                 "PF_WITHGETENV",
                 "PF_WITHLOG"
@@ -191,14 +173,8 @@ every time you launch VS Code and open a C file for the first time after startin
         },
         {
             "name": "parvorm",
-            "includePath": [
-                "${workspaceFolder}/build",
-                "${workspaceFolder}/build/sources",
-                "${workspaceFolder}/extern/zstd/zlibWrapper"
-            ],
+            "mergeConfigurations": true,
             "defines": [
-                "HAVE_CONFIG_H",
-                "WITHMPI",
                 "PF_WITHGETENV",
                 "PF_WITHLOG",
                 "DEBUGGING"

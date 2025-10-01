@@ -323,8 +323,6 @@ every time you launch VS Code and open a C file for the first time after startin
 `.vscode/settings.json`:
 ```json
 {
- 
-    "cSpell.allowCompoundWords": true,
     "cSpell.maxNumberOfProblems": 1000,
     "cSpell.enabledFileTypes": {
         "automake": true,
@@ -332,8 +330,11 @@ every time you launch VS Code and open a C file for the first time after startin
         "cpp": true,
         "form": true,
         "github-actions-workflow": true,
+        "json": true,
         "m4": true,
-        "ruby": true
+        "markdown": true,
+        "ruby": true,
+        "yaml": true
     }
 }
 ```

@@ -1,16 +1,10 @@
-This page describes changes in the repository after the [[latest release|Release-Notes-FORM-4.3.1]]. The format is more or less the same as [Keep a Changelog](https://keepachangelog.com/). It will be occasionally updated. See also the [full git logs](https://github.com/vermaseren/form/compare/v4.3.1...master).
+This page describes changes in the repository after the [[latest release|Release-Notes-FORM-4.3.1]]. The format is more or less the same as [Keep a Changelog](https://keepachangelog.com/). It will be occasionally updated. See also the [full git logs](https://github.com/form-dev/form/compare/v4.3.1...master).
 
 ## Changelog - FORM (Unreleased)
 
-(As of 7 March 2025)
+(As of 13 Jan 2026)
 
 ### Added
-
-- Many changes (TODO: demystify them).
-  - diagram generation
-  - floating point numbers
-  - ...
-
 - Allow reading input from `stdin`
   ([#265](https://github.com/form-dev/form/pull/265))
 
@@ -34,9 +28,20 @@ This page describes changes in the repository after the [[latest release|Release
 - Added `On HumanStats;` to include human-readable numbers in the sorting statistics
   ([#678](https://github.com/form-dev/form/pull/678)).
 
+- Added an interface to the graph generator of the GRACE system, enabling graph generation from within FORM scripts
+  ([295c9bb](https://github.com/form-dev/form/commit/295c9bb8ce520d938712391b59613a89332fd0fb),
+  [#716](https://github.com/form-dev/form/pull/716),
+  [#744](https://github.com/form-dev/form/pull/744))
+
+- Added support for arbitrary precision floating point coefficients and numerical evaluation of common functions and MPL
+  ([6a744e8](https://github.com/form-dev/form/commit/6a744e8d0315b7d6a10280104b98b73361e2c277),
+  [#532](https://github.com/form-dev/form/pull/532),
+  [#680](https://github.com/form-dev/form/pull/680),
+  [#724](https://github.com/form-dev/form/pull/724),
+  [#725](https://github.com/form-dev/form/pull/725))
+
 ***
 
-The following changes and fixes have also been [backported to the 4.3 branch](https://github.com/vermaseren/form/wiki/Recent-ChangeLog-on-4.3-branch).
 
 ### Changed
 

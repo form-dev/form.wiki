@@ -25,6 +25,9 @@ This page describes changes in the repository after the [[latest release|Release
 
 - Added an interface to the FLINT library, for greatly improved polynomial arithmetic performance ([#644](https://github.com/form-dev/form/pull/644)).
 
+- Added `On HumanStats;` to include human-readable numbers in the sorting statistics
+  ([#678](https://github.com/form-dev/form/pull/678)).
+
 ***
 
 The following changes and fixes have also been [backported to the 4.3 branch](https://github.com/vermaseren/form/wiki/Recent-ChangeLog-on-4.3-branch).
@@ -79,6 +82,14 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - FORM now always uses "multirun" mode for temporary file names, to avoid clashes when running multiple concurrent FORM jobs with a
   shared FORMTMP or FORMTMPSORT location ([#591](https://github.com/form-dev/form/pull/591)).
+
+- `IntoHide;` now correctly hides all active expressions at the end of the module. `NIntoHide` has been added to negate this,
+  similar to `Drop`/`NDrop` and `Hide`/`NHide`
+  ([#671](https://github.com/form-dev/form/pull/671)).
+
+- Warnings due to missed `ModuleOption`s for the handling of dollar variables in TFORM and ParFORM are now enabled by default,
+  rather than only when `On AllWarnings;` is set
+  ([#649](https://github.com/form-dev/form/pull/649)).
 
 ### Fixed
 
@@ -175,3 +186,24 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - Fixed a bug when `putfirst_` is used on un-equally sized arguments
   ([#658](https://github.com/form-dev/form/pull/658)).
+
+- Fixed missed termination after syntax errors in `FindLoop`/`ReplaceLoop`
+  ([#660](https://github.com/form-dev/form/pull/660)).
+
+- Fixed incorrect output formatting of `FactArg` applied to a function of a negative vector
+  ([#661](https://github.com/form-dev/form/pull/661)).
+
+- Fixed problems with the `#timeout` mechanism under TFORM
+  ([#672](https://github.com/form-dev/form/pull/672)).
+
+- Fixed a crash when `Transform addargs` or `mulargs` is applied to a function with no arguments
+  ([#688](https://github.com/form-dev/form/pull/688)).
+
+- Fixed an issue with `Repeat` when an enclosed `Sum` creates dummy indices
+  ([#689](https://github.com/form-dev/form/pull/689)).
+
+- Fixed a memory leak in the final stage of sorting in the "sub" buffers
+  ([#691](https://github.com/form-dev/form/pull/691)).
+
+- Fixed an issue which caused TFORM performance degradation in some benchmarks
+  ([#701](https://github.com/form-dev/form/pull/701)).

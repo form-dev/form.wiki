@@ -11,6 +11,9 @@ This page describes changes in the repository after the [[latest release|Release
   - floating point numbers
   - ...
 
+- Allow reading input from `stdin`
+  ([#265](https://github.com/form-dev/form/pull/265))
+
 - Partially implemented `#continuedo`
   ([#443](https://github.com/vermaseren/form/pull/443)).
 
@@ -22,6 +25,9 @@ This page describes changes in the repository after the [[latest release|Release
 
 - To ease debugging efforts, FORM can now print a stack trace on termination on Linux systems, if enabled at compile time
   and `eu-addr2line` or `addr2line` are available ([#526](https://github.com/form-dev/form/pull/526)).
+
+- Added support for compression of sort files with Zstandard, resulting in a small performance improvement for heavy disk-based sorts
+  ([#541](https://github.com/form-dev/form/pull/541)).
 
 - Added an interface to the FLINT library, for greatly improved polynomial arithmetic performance ([#644](https://github.com/form-dev/form/pull/644)).
 
@@ -90,6 +96,9 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 - Warnings due to missed `ModuleOption`s for the handling of dollar variables in TFORM and ParFORM are now enabled by default,
   rather than only when `On AllWarnings;` is set
   ([#649](https://github.com/form-dev/form/pull/649)).
+
+- The default build no longer specifies `-march=native` to avoid crashes when running FORM on heterogeneous computing clusters
+  ([#706](https://github.com/form-dev/form/pull/706)).
 
 ### Fixed
 
@@ -207,3 +216,12 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - Fixed an issue which caused TFORM performance degradation in some benchmarks
   ([#701](https://github.com/form-dev/form/pull/701)).
+
+- Fixed an out-of-bounds read when reading the setup parameters
+  ([#714](https://github.com/form-dev/form/pull/714)).
+
+- Fixed a memory leak due to nested `#procedure` definitions
+  ([#722](https://github.com/form-dev/form/pull/722)).
+
+- Fixed a memory leak when a dollar variable is incremented by the pre-processor
+  ([#720](https://github.com/form-dev/form/pull/720)).

@@ -1,3 +1,7 @@
+This will be deleted -- there will be no 4.3.2.
+
+---
+
 This page describes changes on the [4.3 branch](https://github.com/vermaseren/form/tree/4.3) of the repository after the [[latest release|Release-Notes-FORM-4.3.1]]. The format is more or less the same as [Keep a Changelog](https://keepachangelog.com/). It will be occasionally updated. See also the [full git logs](https://github.com/vermaseren/form/compare/v4.3.1...4.3).
 
 ## Changelog - FORM (Unreleased)

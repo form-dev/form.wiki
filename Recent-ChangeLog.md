@@ -17,12 +17,21 @@ This page describes changes in the repository after the [[latest release|Release
 - `On SortReallocate` and `#SortReallocate` to control the reallocation of the sort buffer at the end of modules
   ([#537](https://github.com/vermaseren/form/pull/537)).
 
+- Read-only mode for `TableBase`, allows the opening of tablebase files without write permissions
+  ([#513](https://github.com/form-dev/form/pull/531))
+
+- To ease debugging efforts, FORM can now print a stack trace on termination on Linux systems, if enabled at compile time
+  and `eu-addr2line` or `addr2line` are available ([#526](https://github.com/form-dev/form/pull/526)).
+
+- Added an interface to the FLINT library, for greatly improved polynomial arithmetic performance ([#644](https://github.com/form-dev/form/pull/644)).
+
 ***
 
 The following changes and fixes have also been [backported to the 4.3 branch](https://github.com/vermaseren/form/wiki/Recent-ChangeLog-on-4.3-branch).
 
 ### Changed
 
+- Print a more useful error message in case of `MaxTermSize`-related crashes ([#289](https://github.com/form-dev/form/pull/289)).
 - `Format Mathematica` now encloses dot products
   ([#472](https://github.com/vermaseren/form/pull/472))
   as well as entire expressions
@@ -67,6 +76,9 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - Changed Fortran output to append a floating-point suffix to integer literals exceeding `2^31-1`, which fixes issues caused by overly large integer literals when using 64-bit Fortran compilers
   ([#584](https://github.com/vermaseren/form/pull/584)).
+
+- FORM now always uses "multirun" mode for temporary file names, to avoid clashes when running multiple concurrent FORM jobs with a
+  shared FORMTMP or FORMTMPSORT location ([#591](https://github.com/form-dev/form/pull/591)).
 
 ### Fixed
 
@@ -154,3 +166,12 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - Fixed typos in error messages for the `#breakdo` instruction
   ([2319a49](https://github.com/vermaseren/form/commit/2319a49ef0a2add63c6caac011e482d0d5d8737f)).
+
+- Fixed a memory leak when working inside dollar variables
+  ([#652](https://github.com/form-dev/form/pull/652)).
+
+- Fixed missed application of antisymmetric function properties after `ChainIn`
+  ([#657](https://github.com/form-dev/form/pull/657)).
+
+- Fixed a bug when `putfirst_` is used on un-equally sized arguments
+  ([#658](https://github.com/form-dev/form/pull/658)).

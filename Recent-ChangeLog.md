@@ -14,8 +14,8 @@ This page describes changes in the repository after the [[latest release|Release
 - Allow reading input from `stdin`
   ([#265](https://github.com/form-dev/form/pull/265))
 
-- Partially implemented `#continuedo`
-  ([#443](https://github.com/vermaseren/form/pull/443)).
+- Implemented `#continuedo` to break out of pre-processor `#do` loops
+  ([#443](https://github.com/vermaseren/form/pull/443)) and ([#740](https://github.com/form-dev/form/pull/740)).
 
 - `On SortReallocate` and `#SortReallocate` to control the reallocation of the sort buffer at the end of modules
   ([#537](https://github.com/vermaseren/form/pull/537)).
@@ -99,6 +99,9 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - The default build no longer specifies `-march=native` to avoid crashes when running FORM on heterogeneous computing clusters
   ([#706](https://github.com/form-dev/form/pull/706)).
+
+- `putfirst_` can now be used with tensors
+  ([#751](https://github.com/form-dev/form/pull/751)).
 
 ### Fixed
 
@@ -225,3 +228,21 @@ The following changes and fixes have also been [backported to the 4.3 branch](ht
 
 - Fixed a memory leak when a dollar variable is incremented by the pre-processor
   ([#720](https://github.com/form-dev/form/pull/720)).
+
+- Fixed a crash in the tokeniser due to heavy use of bracket substitutions
+  ([#731](https://github.com/form-dev/form/pull/731)).
+
+- Fixed infinite loops in the parser after syntax errors
+  ([#732](https://github.com/form-dev/form/pull/732)).
+
+- Fixed a bug when using hidden expressions on the RHS when using `InParallel;` mode
+  ([#733](https://github.com/form-dev/form/pull/733)).
+
+- Fixed a bug when using built-in macros in a procedure with an argument-field wildcard
+  ([#734](https://github.com/form-dev/form/pull/734)).
+
+- Fixed problems with dummy index renumbering, in combination with `Keep Brackets;`
+  ([#737](https://github.com/form-dev/form/pull/737)).
+
+- Fixed a memory leak when factorised dollar variables are factorised again
+  ([#752](https://github.com/form-dev/form/pull/752)).

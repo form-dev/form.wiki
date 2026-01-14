@@ -5,8 +5,10 @@ This page describes changes in the repository after the [[latest release|Release
 (As of 13 Jan 2026)
 
 ### Added
+<!-- This is in v4.3.0
 - Allow reading input from `stdin`
   ([#265](https://github.com/form-dev/form/pull/265))
+-->
 
 - Implemented `#continuedo` to break out of pre-processor `#do` loops
   ([#443](https://github.com/vermaseren/form/pull/443)) and ([#740](https://github.com/form-dev/form/pull/740)).

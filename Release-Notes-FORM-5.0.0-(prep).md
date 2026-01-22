@@ -7,9 +7,6 @@ This page describes changes in the repository after the [[latest release|Release
 ## Changelog - FORM 5.0.0 (YYYY-YY-DD)
 
 ### Added
-#### FLINT interface
-- Added an interface to the FLINT library, for greatly improved polynomial arithmetic performance ([#644](https://github.com/form-dev/form/pull/644)).
-
 #### Diagram generator based on GRACE
 - Added an interface to the graph generator of the GRACE system, enabling graph generation from within FORM scripts
   ([295c9bb](https://github.com/form-dev/form/commit/295c9bb8ce520d938712391b59613a89332fd0fb),
@@ -23,6 +20,9 @@ This page describes changes in the repository after the [[latest release|Release
   [#680](https://github.com/form-dev/form/pull/680),
   [#724](https://github.com/form-dev/form/pull/724),
   [#725](https://github.com/form-dev/form/pull/725))
+
+#### FLINT interface
+- Added an interface to the FLINT library, for greatly improved polynomial arithmetic performance ([#644](https://github.com/form-dev/form/pull/644)).
 
 #### Other additions
 - Implemented `#continuedo` to break out of pre-processor `#do` loops

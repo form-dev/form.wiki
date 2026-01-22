@@ -2,8 +2,6 @@
 
 We introduce FORM 5.0.0, a new major release. We have made over 50 bug fixes related to features available up to version 4.3.1, and introduced a variety of major and minor new features, which are detailed below.
 
-This page describes changes in the repository after the [[latest release|Release-Notes-FORM-4.3.1]]. The format is more or less the same as [Keep a Changelog](https://keepachangelog.com/). It will be occasionally updated. See also the [full git logs](https://github.com/form-dev/form/compare/v4.3.1...master).
-
 ## Changelog - FORM 5.0.0 (YYYY-YY-DD)
 
 ### Added

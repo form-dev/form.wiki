@@ -36,7 +36,6 @@ We introduce FORM 5.0.0, a new major release. We have made over 50 bug fixes rel
 - Added `On HumanStats;` to include human-readable numbers in the sorting statistics
   ([#678](https://github.com/form-dev/form/pull/678)).
 
-***
 
 
 ### Changed
@@ -92,6 +91,7 @@ We introduce FORM 5.0.0, a new major release. We have made over 50 bug fixes rel
   ([#706](https://github.com/form-dev/form/pull/706)).
 - `putfirst_` can now be used with tensors
   ([#751](https://github.com/form-dev/form/pull/751)).
+- Relaxed placement restrictions for `ModuleOption` statements controlling the handling of $-variables during parallel execution ([#762](https://github.com/vermaseren/form/pull/762)).
 
 ### Fixed
 
@@ -190,3 +190,6 @@ We introduce FORM 5.0.0, a new major release. We have made over 50 bug fixes rel
   ([#737](https://github.com/form-dev/form/pull/737)).
 - Fixed a memory leak when factorised dollar variables are factorised again
   ([#752](https://github.com/form-dev/form/pull/752)).
+- Removed stray `&` characters from warnings ([#762](https://github.com/vermaseren/form/pull/762)).
+- Made warnings for illegal information in number-of-arguments properties of functions non-fatal ([#762](https://github.com/vermaseren/form/pull/762)).
+- Fixed an incorrect error message in the `InParallel` statement ([#762](https://github.com/vermaseren/form/pull/762)).

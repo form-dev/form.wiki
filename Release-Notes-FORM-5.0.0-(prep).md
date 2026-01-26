@@ -94,6 +94,8 @@ We introduce FORM 5.0.0, a new major release. We have made over 50 bug fixes rel
 - `putfirst_` can now be used with tensors
   ([#751](https://github.com/form-dev/form/pull/751)).
 - Relaxed placement restrictions for `ModuleOption` statements controlling the handling of $-variables during parallel execution ([#762](https://github.com/vermaseren/form/pull/762)).
+- A warning is now printed when conflicting dollar-variable moduleoptions are specified
+  ([#779](https://github.com/form-dev/form/pull/779)).
 
 ### Fixed
 

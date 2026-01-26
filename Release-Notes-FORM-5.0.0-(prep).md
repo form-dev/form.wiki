@@ -37,6 +37,8 @@ We introduce FORM 5.0.0, a new major release. We have made over 50 bug fixes rel
   ([#678](https://github.com/form-dev/form/pull/678)).
 - Added command-line switch `-vv` to print verbose version information
   ([#780](https://github.com/form-dev/form/pull/780)).
+- Added the `SubSubVersion_` pre-processor variable, which gives the patch version
+  ([#784](https://github.com/form-dev/form/pull/784)).
 
 
 

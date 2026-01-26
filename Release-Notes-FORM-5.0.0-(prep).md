@@ -35,6 +35,8 @@ We introduce FORM 5.0.0, a new major release. We have made over 50 bug fixes rel
   ([#541](https://github.com/form-dev/form/pull/541)).
 - Added `On HumanStats;` to include human-readable numbers in the sorting statistics
   ([#678](https://github.com/form-dev/form/pull/678)).
+- Added command-line switch `-vv` to print verbose version information
+  ([#780](https://github.com/form-dev/form/pull/780)).
 
 
 

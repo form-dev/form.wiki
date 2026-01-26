@@ -3,7 +3,7 @@ The steps for creating a new release are outlined below.
 ### 1. Check for errors on the last CI run
 
 Ensure that all jobs in
-the [CI pipeline for the latest commit](https://github.com/vermaseren/form/actions?query=branch%3Amaster)
+the [CI pipeline for the latest commit](https://github.com/form-dev/form/actions?query=branch%3Amaster)
 have completed successfully without any failures.
 
 Note: Build and test failures in the native Windows build within the `Deploy` workflow are currently ignored. To guarantee that Windows binaries are included in the final distribution, we need to check that the build and tests pass.
@@ -22,10 +22,9 @@ The page title should be like `Release Notes FORM X.Y.Z` (e.g., `Release Notes F
 
   - `MAJORVERSION`: Represents the major version of FORM (e.g., `4` of `FORM 4.3.1`).
   - `MINORVERSION`: Represents the minor version of FORM (e.g., `3` of `FORM 4.3.1`).
+  - `PATCHVERSION`: Represents the patch version of FORM (e.g., `1` of `FORM 4.3.1`).
   - `PRODUCTIONDATE`: Specifies the release date, used as a fallback for `__DATE__`.
   - `BETAVERSION`: Defined for beta versions. Should be undefined in official releases.
-
-  Note that there is no `PATCHVERSION` variable.
 
 - The source files include a copyright notice.
   Ensure the copyright year is updated.
@@ -48,7 +47,7 @@ Note that the build system relies on these version tags to set the software vers
 ### 5. Edit GitHub Releases
 
 Pushing the version tag should trigger the CI pipeline to create a new release on
-[GitHub Releases](https://github.com/vermaseren/form/releases),
+[GitHub Releases](https://github.com/form-dev/form/releases),
 including asset uploads.
 Edit it as necessary.
 

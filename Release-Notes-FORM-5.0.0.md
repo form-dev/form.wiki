@@ -1,8 +1,6 @@
-(In preparation)
+We introduce FORM 5.0.0, a new major release. We have made 50 bug fixes related to features available up to version 4.3.1, and introduced a variety of major and minor new features, which are detailed below.
 
-We introduce FORM 5.0.0, a new major release. We have made over 50 bug fixes related to features available up to version 4.3.1, and introduced a variety of major and minor new features, which are detailed below.
-
-## Changelog - FORM 5.0.0 (YYYY-YY-DD)
+## Changelog - FORM 5.0.0 (2026-01-27)
 
 ### Added
 #### Diagram generator based on GRACE

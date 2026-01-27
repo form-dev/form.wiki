@@ -2,6 +2,7 @@
 TODO:
 - homebrew/core/form?
 - Check installation on each OS.
+- flint-devel for centos/etc.
 -->
 
 ## Using a package manager
@@ -33,10 +34,12 @@ You can build your own FORM binaries on Unix-like systems
 or [Cygwin](https://www.cygwin.com/)).
 To compile
 FORM sources, you need reasonably modern C and C++ compilers and the
-`make` utility. We recommend building FORM with two external libraries,
-[GMP](https://gmplib.org/) and [zlib](https://zlib.net/).
+`make` utility. We recommend building FORM with the external libraries,
+[GMP](https://gmplib.org/), [MPFR](https://www.mpfr.org/), [zlib](https://zlib.net/),
+[zstd](https://github.com/facebook/zstd) and [FLINT](https://flintlib.org/)
+(note that FLINT >= v3.2 is required, which may not yet be provided by your package repository).
 Moreover, it is highly recommended to run
-the [test suite](https://github.com/vermaseren/form/tree/master/check/)
+the [test suite](https://github.com/form-dev/form/tree/master/check/)
 to check whether executables are correctly compiled,
 which needs [Ruby](https://www.ruby-lang.org/en/) with the so-called
 `test/unit` library.
@@ -44,15 +47,15 @@ All of them can be installed by:
 - Debian or Ubuntu
 ```
 sudo apt-get update
-sudo apt-get install build-essential libgmp-dev ruby zlib1g-dev
+sudo apt-get install build-essential ruby libgmp-dev libmpfr-dev zlib1g-dev libzstd-dev libflint-dev
 ```
 - Fedora
 ```
-sudo dnf install gcc-c++ gmp-devel make ruby rubygem-test-unit zlib-devel
+sudo dnf install gcc-c++ make ruby rubygem-test-unit gmp-devel zlib-devel libzstd-devel flint-devel
 ```
 - CentOS
 ```
-sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel
+sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel libzstd-devel
 ```
 - Cygwin (with apt-cyg<sup>[1](#myfootnote-apt-cyg)</sup>)
 ```
@@ -60,10 +63,10 @@ apt-cyg update
 apt-cyg install gcc-g++ libgmp-devel make ruby ruby-test-unit zlib-devel
 ```
 Source distributions of stable versions of FORM can be found in the
-[Releases](https://github.com/vermaseren/form/releases) page as
+[Releases](https://github.com/form-dev/form/releases) page as
 files with the name `form-<version>.tar.gz`.
-As of April 2023, the latest source distribution is
-[form-4.3.1.tar.gz](https://github.com/vermaseren/form/releases/download/v4.3.1/form-4.3.1.tar.gz).
+As of January 2026, the latest source distribution is
+[form-5.0.0.tar.gz](https://github.com/form-dev/form/releases/download/v5.0.0/form-5.0.0.tar.gz).
 Note that GitHub provides "Source code (zip)" and "Source code (tar.gz)" links,
 but these are really "only source code" and insufficient for building.
 The page also contains pre-built reference manuals and binaries for some specific systems.
@@ -82,7 +85,7 @@ to the `./configure` script. You can also manually copy the compiled
 binary `sources/form` to any directory. In addition to `form`, `tform` will be
 compiled when POSIX Threads are available. More advanced options are
 found in the help message shown by `./configure --help`.
-The file "[INSTALL](https://github.com/vermaseren/form/blob/master/INSTALL)"
+The file "[INSTALL](https://github.com/form-dev/form/blob/master/INSTALL)"
 also contains descriptions of some options.
 
 ## Building from the source repository
@@ -91,27 +94,26 @@ If you are not satisfied with a release version for some reason, you can
 build FORM from the development repository. This requires additional
 software: [Git](https://git-scm.com/) and
 [Autoconf](https://www.gnu.org/software/autoconf/)/[Automake](https://www.gnu.org/software/automake/).
-Note that the current source repository, as version 5.0beta, also requires [GNU MPFR](https://www.mpfr.org/).
 They can be installed by, in addition to the packages shown in the previous section:
 - Debian or Ubuntu
 ```
-sudo apt-get install automake git  # add libmpfr-dev for 5.0beta
+sudo apt-get install automake git
 ```
 - Fedora
 ```
-sudo dnf install automake git  # add mpfr-devel for 5.0beta
+sudo dnf install automake git
 ```
 - CentOS
 ```
-sudo yum install automake git  # add mpfr-devel for 5.0beta
+sudo yum install automake git
 ```
 - Cygwin (with apt-cyg)
 ```
-apt-cyg install automake git  # add libmpfr-devel for 5.0beta
+apt-cyg install automake git
 ```
 Then, you can clone the repository by
 ```
-git clone https://github.com/vermaseren/form
+git clone https://github.com/form-dev/form
 ```
 which generates a `form` directory. Note that [shallow clones](https://git-scm.com/docs/shallow) may not work because the build system needs to find the release tag.
 Then, type the following commands in

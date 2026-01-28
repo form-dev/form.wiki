@@ -9,7 +9,7 @@ If you know more editors/IDEs/plugins that support FORM, please make a comment i
 ### [Vim](https://www.vim.org/)/[Neovim](https://neovim.io/)
 
 - Builtin FORM 2 syntax highlighting ([file](https://github.com/vim/vim/blob/master/runtime/syntax/form.vim))
-- [tueda/form.vim](https://github.com/tueda/form.vim): syntax highlighting for FORM 4 and later
+- [form-dev/form.vim](https://github.com/form-dev/form.vim): syntax highlighting for FORM 4 and later
 
 ### [Visual Studio Code](https://code.visualstudio.com/)
 

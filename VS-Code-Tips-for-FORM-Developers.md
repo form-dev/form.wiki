@@ -1156,5 +1156,5 @@ every time you launch VS Code and open a C file for the first time after startin
 
 Use the following command to list all words not recognised by cspell:
 ```bash
-npx cspell --words-only --exclude extern $(git ls-files) | sort | uniq -c | sort -nr
+npx -y cspell --words-only --exclude extern $(git ls-files) | sort | uniq -c | sort -nr
 ```

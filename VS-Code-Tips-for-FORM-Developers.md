@@ -1,4 +1,4 @@
-Since [Visual Studio Code (VS Code)](https://code.visualstudio.com/) is [used by many people](https://survey.stackoverflow.co/2025/technology#most-popular-technologies-dev-envs), it would be helpful to introduce some useful configuration tips (i.e., [workspace settings](https://code.visualstudio.com/docs/getstarted/settings#_workspace-settings) in `.vscode/*.json`) for VS Code here.
+Since [Visual Studio Code (VS Code)](https://code.visualstudio.com/) is [used by many people](https://survey.stackoverflow.co/2025/technology#most-popular-technologies-dev-envs), it would be helpful to introduce some useful configuration tips (i.e., [workspace settings](https://code.visualstudio.com/docs/getstarted/settings#_workspace-settings) in `.vscode/*.json`; [Example](https://gist.github.com/tueda/f938bdf6f09d210ee0d27bcdb9ab10fa)) for VS Code here.
 
 For simplicity, we assume a Linux environment, the local repository is cloned from [your fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo):
 ```bash
@@ -42,7 +42,15 @@ VS Code's [auto-formatter](https://code.visualstudio.com/docs/editor/codebasics#
 
 # Folding
 
-The FORM source code utilizes [folding](https://code.visualstudio.com/docs/editor/codebasics#_folding) extensively with the fold markers `#[` and `#]`. Unfortunately, as of April 2024, VS Code [does not support folding based on custom markers](https://github.com/Microsoft/vscode/issues/36002). This is implemented, for example, by the following extension:
+The FORM source code utilizes [folding](https://code.visualstudio.com/docs/editor/codebasics#_folding) extensively with the fold markers `#[` and `#]`. A fold (in the [stedi editor](https://www.nikhef.nl/~form/maindir/others/stedi/stedi.html)) is defined by two marker lines:
+```
+???#[LABEL:
+...
+???#]LABEL:
+```
+The first three characters are arbitrary. The substring from `#` through `:` must be identical in both lines, except that the opening line uses `[` and the closing line uses `]`. A closed fold is encoded by a trailing space on the closing fold line.
+
+Unfortunately, as of April 2024, VS Code [does not support folding based on custom markers](https://github.com/Microsoft/vscode/issues/36002). This is implemented, for example, by the following extension:
 
 - [Explicit Folding](https://marketplace.visualstudio.com/items?itemName=zokugun.explicit-folding) (`zokugun.explicit-folding`)
 

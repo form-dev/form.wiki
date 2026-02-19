@@ -69,7 +69,8 @@ As of January 2026, the latest source distribution is
 [form-5.0.0.tar.gz](https://github.com/form-dev/form/releases/download/v5.0.0/form-5.0.0.tar.gz).
 Note that GitHub provides "Source code (zip)" and "Source code (tar.gz)" links,
 but these are really "only source code" and insufficient for building.
-The page also contains pre-built reference manuals and binaries for some specific systems.
+The page also contains pre-built reference manuals and binaries for several platforms.
+They are built on GitHub Actions runners, and the binaries are statically linked where possible.
 
 After downloading the  source distribution and unpacking it, you need
 to type the following commands in the generated directory:

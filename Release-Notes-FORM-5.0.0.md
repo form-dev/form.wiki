@@ -2,6 +2,9 @@ We introduce FORM 5.0.0, a new major release. We have made 50 bug fixes related 
 
 ## Changelog - FORM 5.0.0 (2026-01-27)
 
+### Caveats
+- FORM 5.0.0 introduces optional dependencies on `mpfr`, `flint`, and `zstd`. If these libraries are not available, some features will be disabled. Linking against these libraries (as well as `gmp` and `zlib`) is strongly recommended.
+
 ### Added
 #### Diagram generator based on GRACE
 - Added an interface to the graph generator of the GRACE system, enabling graph generation from within FORM scripts

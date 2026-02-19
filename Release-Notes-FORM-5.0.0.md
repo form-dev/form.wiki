@@ -4,6 +4,7 @@ We introduce FORM 5.0.0, a new major release. We have made 50 bug fixes related 
 
 ### Caveats
 - FORM 5.0.0 introduces optional dependencies on `mpfr`, `flint`, and `zstd`. If these libraries are not available, some features will be disabled. Linking against these libraries (as well as `gmp` and `zlib`) is strongly recommended.
+- The `topologies_` function has been removed in favour of `diagrams_` with `TopologiesOnly_`.
 
 ### Added
 #### Diagram generator based on GRACE

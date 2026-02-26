@@ -197,7 +197,7 @@ Analysis Techniques in Physics Research (ACAT 2010)](http://acat2010.cern.ch/ind
 - [HyperFORM](https://github.com/adamkardos/HyperFORM): Analytic integration package for FORM using hyperlogarithms. [[Paper]](https://inspirehep.net/literature/3086305)
 - [mincer](https://www.nikhef.nl/~form/maindir/packages/mincer/mincer.html): evaluates massless three-loop propagator-like integrals. [[Paper]](https://inspirehep.net/literature/286786) [[Paper]](https://inspirehep.net/literature/30575)
 - [OPITeR](https://bitbucket.org/jaegoode/opiter): A program for tensor reduction of multi-loop Feynman Integrals. [[Paper]](https://inspirehep.net/literature/2845539)
-- [summar](https://www.nikhef.nl/~form/maindir/packages/summer/summer.html): manipulates harmonic sums and many classes of related sums, including multiple zeta values. [[Paper]](https://inspirehep.net/literature/471450)
+- [summer](https://www.nikhef.nl/~form/maindir/packages/summer/summer.html): manipulates harmonic sums and many classes of related sums, including multiple zeta values. [[Paper]](https://inspirehep.net/literature/471450)
 - [XSummer](https://www-zeuthen.desy.de/~moch/xsummer/index.html): provides expansions of transcendental functions and performs symbolic summation. [[Paper]](https://inspirehep.net/literature/689099)
 
 ## For Developers

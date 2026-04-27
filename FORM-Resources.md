@@ -200,6 +200,11 @@ Analysis Techniques in Physics Research (ACAT 2010)](http://acat2010.cern.ch/ind
 - [summer](https://www.nikhef.nl/~form/maindir/packages/summer/summer.html): manipulates harmonic sums and many classes of related sums, including multiple zeta values. [[Paper]](https://inspirehep.net/literature/471450)
 - [XSummer](https://www-zeuthen.desy.de/~moch/xsummer/index.html): provides expansions of transcendental functions and performs symbolic summation. [[Paper]](https://inspirehep.net/literature/689099)
 
+## Miscellaneous Tools
+
+- [formset](https://github.com/tueda/formset): A tool for generating `form.set` files.
+- [formprof](https://github.com/tueda/formprof): A profiler for analyzing FORM logs.
+
 ## For Developers
 
 - Lecture materials from the Madrid workshop: https://www.nikhef.nl/~form/maindir/documentation/workshop/workshop.html

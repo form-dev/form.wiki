@@ -18,6 +18,7 @@ See the [full git logs](https://github.com/vermaseren/form/compare/v5.0.0...v5.X
 
 - Fixed possible use-after-free in TFORM when using `ModuleOption maximum` or `ModuleOption minimum`
   ([#797](https://github.com/form-dev/form/pull/797))
+  ([#813](https://github.com/form-dev/form/pull/813))
 - Fixed discrepancy in minimum `LargeSize` calculation for master sort blocks, when using sortbots
   ([#806](https://github.com/form-dev/form/pull/806))
 - Fixed typo in memory re-allocation in GetTable

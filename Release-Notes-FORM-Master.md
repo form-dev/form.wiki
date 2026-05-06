@@ -23,3 +23,7 @@ See the [full git logs](https://github.com/vermaseren/form/compare/v5.0.0...v5.X
   ([#806](https://github.com/form-dev/form/pull/806))
 - Fixed typo in memory re-allocation in GetTable
   ([#811](https://github.com/form-dev/form/pull/811))
+- [ParFORM] Fixed hangs caused by runtime errors
+  ([#818](https://github.com/form-dev/form/pull/818))
+- [ParFORM] Fixed reading expressions unhidden by `UnHide` in `InParallel` mode
+  ([#818](https://github.com/form-dev/form/pull/818))

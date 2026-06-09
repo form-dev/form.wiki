@@ -220,6 +220,6 @@ Analysis Techniques in Physics Research (ACAT 2010)](http://acat2010.cern.ch/ind
 
 ### Useful Scripts:
 
-- Fetch files for `formlib/`, to run the tests in `check/extra` as GitHub Actions does:
+- Fetch files for `formlib/`, to run the tests in `check/extra` as GitHub Actions does: https://gist.github.com/jodavies/49da8f04e7fe488fdc86df35a5714bd1
 - Run the test suite in the same way as GitHub Actions, including running under `valgrind`:
-- Run the test suite to create a coverage report:
+- Run the test suite to create a coverage report: https://gist.github.com/jodavies/a99272b9dbadb6b74c06465a3edd4e14

@@ -217,3 +217,9 @@ Analysis Techniques in Physics Research (ACAT 2010)](http://acat2010.cern.ch/ind
 - Wiki: https://github.com/form-dev/form/wiki
   - Release Procedures: https://github.com/form-dev/form/wiki/Release-Procedure
   - VS Code Tips for FORM Developers: https://github.com/form-dev/form/wiki/VS-Code-Tips-for-FORM-Developers
+
+### Useful Scripts:
+
+- Fetch files for `formlib/`, to run the tests in `check/extra` as GitHub Actions does:
+- Run the test suite in the same way as GitHub Actions, including running under `valgrind`:
+- Run the test suite to create a coverage report:

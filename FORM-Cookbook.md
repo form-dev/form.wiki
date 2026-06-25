@@ -303,3 +303,38 @@ We get:
        + f(x2)*f1(2)
       ;
 ```
+
+## Using a FORM script as an executable
+
+If you do not mind wrapping your script in a fold, you can write:
+```form
+#!/bin/sh
+exec form - <<END
+#include $0 # main
+END
+*--#[ main :
+#message Hello world
+.end
+*--#] main :
+```
+A more complicated example to pass command-line arguments:
+```form
+#!/bin/bash
+set -euo pipefail
+defs=(-D "NARGS_=$#")
+i=1
+for a in "$@"; do
+  defs+=(-D "ARG${i}_=$a")
+  ((i++))
+done
+exec form "${defs[@]}" - <<END
+#include $0 # main
+END
+*--#[ main :
+#message Hello world
+#do i=1,`NARGS_'
+  #message ARG`i'_ = `ARG`i'_'
+#enddo
+.end
+*--#] main :
+```

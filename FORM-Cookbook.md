@@ -320,7 +320,6 @@ END
 A more complicated example to pass command-line arguments:
 ```form
 #!/bin/bash
-set -euo pipefail
 defs=(-D "NARGS_=$#")
 i=1
 for a in "$@"; do

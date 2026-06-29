@@ -4,7 +4,7 @@ For simplicity, we assume a Linux environment, the local repository is cloned fr
 ```bash
 git clone git@github.com:YOUR_GITHUB_USER_NAME/form.git
 cd form
-git remote add upstream https://github.com/vermaseren/form.git
+git remote add upstream https://github.com/form-dev/form.git
 ```
 and the build directory (using out-of-source build) is `build`:
 ```bash

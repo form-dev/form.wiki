@@ -6,6 +6,22 @@
 
 ---
 
+## Changelog - FORM 5.0.X (YYYY-MM-DD)
+
+These changes are present on the master branch, and will form the basis of the next release.
+
+### Added
+
+### Changed
+
+### Fixed
+
+- **SEVERE** Fixed a bug in the flint interface, which lost overall factors of univariate
+  polynomials in modules which change FORM's sort ordering (`On highfirst;`) and also call `FactArg`.
+  ([#860](https://github.com/form-dev/form/pull/860))
+
+---
+
 ## Changelog - FORM 5.0.1 (2026-06-24)
 
 FORM 5.0.1 is a patch release, which contains the following changes and fixes.

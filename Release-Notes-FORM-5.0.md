@@ -22,6 +22,8 @@ These changes are present on the master branch, and will form the basis of the n
 
 ---
 
+<a name="v5.0.1"></a>
+
 ## Changelog - FORM 5.0.1 (2026-06-24)
 
 FORM 5.0.1 is a patch release, which contains the following changes and fixes.
@@ -77,6 +79,8 @@ See the [full git logs](https://github.com/vermaseren/form/compare/v5.0.0...v5.0
   ([#818](https://github.com/form-dev/form/pull/818))
 
 ---
+
+<a name="v5.0.0"></a>
 
 ## Changelog - FORM 5.0.0 (2026-01-27)
 

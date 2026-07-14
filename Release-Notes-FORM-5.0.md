@@ -14,6 +14,10 @@ These changes are present on the master branch, and will form the basis of the n
 
 ### Changed
 
+- Tamed the scaling of the threadbuckets with `MaxTermSize`, greatly reducing FORM's memory allocation
+  size for larger values.
+  ([#829](https://github.com/form-dev/form/pull/829))
+
 ### Fixed
 
 - **SEVERE** Fixed a bug in the flint interface, which lost overall factors of univariate

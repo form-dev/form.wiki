@@ -65,8 +65,8 @@ apt-cyg install gcc-g++ libgmp-devel make ruby ruby-test-unit zlib-devel
 Source distributions of stable versions of FORM can be found in the
 [Releases](https://github.com/form-dev/form/releases) page as
 files with the name `form-<version>.tar.gz`.
-As of January 2026, the latest source distribution is
-[form-5.0.0.tar.gz](https://github.com/form-dev/form/releases/download/v5.0.0/form-5.0.0.tar.gz).
+As of July 2026, the latest source distribution is
+[form-5.0.1.tar.gz](https://github.com/form-dev/form/releases/download/v5.0.1/form-5.0.1.tar.gz).
 Note that GitHub provides "Source code (zip)" and "Source code (tar.gz)" links,
 but these are really "only source code" and insufficient for building.
 The page also contains pre-built reference manuals and binaries for several platforms.

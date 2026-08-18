@@ -180,6 +180,7 @@ Analysis Techniques in Physics Research (ACAT 2010)](http://acat2010.cern.ch/ind
 
 ## Workshops
 
+- [FORM Developer's Workshop 2027 (CERN, July 2027)](https://indico.cern.ch/event/1712701/)
 - [FORM Developer's Workshop 2026 (Amsterdam, June 2026)](https://indico.nikhef.nl/event/7533/)
 - [FORM Developer's Workshop 2025 (Liverpool, June 2025)](https://conference.ippp.dur.ac.uk/event/1459/)
 - [FORM and Symbolica developers meeting (Zurich, May 2024)](https://indico.cern.ch/event/1386443/)

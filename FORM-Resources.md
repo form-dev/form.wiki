@@ -192,6 +192,7 @@ Analysis Techniques in Physics Research (ACAT 2010)](http://acat2010.cern.ch/ind
 - [DECO](https://github.com/cbmarini/DECO): A FORM program to enumerate subleading operator bases for effective theories. [[Paper]](https://inspirehep.net/literature/2612931)
 - [FMFT](https://github.com/apik/fmft/): evaluates four-loop fully massive tadpole Feynman diagrams. [[Paper]](https://inspirehep.net/literature/1608891)
 - [Forcer](https://github.com/benruijl/forcer): A FORM program for the integration of four-loop massless propagator diagrams. [[Paper]](https://inspirehep.net/literature/1593949)
+- [FORMapart (LinApart)](https://github.com/adamkardos/LinApart): performs multivariate partial fraction decomposition for linear denominators. [[Paper]](https://inspirehep.net/literature/3175019)
 - [harmpol](https://www.nikhef.nl/~form/maindir/packages/harmpol/harmpol.html): performs manipulations involving harmonic polylogarithms, including Mellin transforms and inverse Mellin transforms. [[Paper]](https://inspirehep.net/literature/499300)
 - [IBIS](https://github.com/cbmarini/IBIS): solves inverse binomial sums in terms of S-sums. [[Paper]](https://inspirehep.net/literature/2938748)
 - [HyperFORM](https://github.com/adamkardos/HyperFORM): Analytic integration package for FORM using hyperlogarithms. [[Paper]](https://inspirehep.net/literature/3086305)

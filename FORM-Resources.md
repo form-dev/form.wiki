@@ -6,8 +6,9 @@ If you have suggestions for additions or changes, please comment in
 - Source code: https://github.com/form-dev/form
   - Issue Tracker: https://github.com/form-dev/form/issues
   - Discussion Forum: https://github.com/form-dev/form/discussions
-- Reference manual: https://form-dev.github.io/form-docs/stable/manual/
-- Man page: https://form-dev.github.io/form-docs/stable/man1/
+- Documentation for the latest stable release:
+  - Reference manual: https://form-dev.github.io/form-docs/stable/manual/
+  - Man page: https://form-dev.github.io/form-docs/stable/man1/
 - Wiki: https://github.com/form-dev/form/wiki
   - Installation: https://github.com/form-dev/form/wiki/Installation
   - Editor Support: https://github.com/form-dev/form/wiki/Editor-Support

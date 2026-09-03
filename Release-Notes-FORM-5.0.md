@@ -34,6 +34,8 @@ These changes are present on the master branch, and will form the basis of the n
   ([#865](https://github.com/form-dev/form/pull/865))
 - Fixed misaligned stats print when expression names are very long.
   ([#872](https://github.com/form-dev/form/pull/872))
+- Fixed units error in `On HumanStats;`
+  ([#896](https://github.com/form-dev/form/pull/896))
 
 ---
 

@@ -25,7 +25,7 @@ These changes are present on the master branch, and will form the basis of the n
 
 ### Performance
 
-- Added an extra level to TFORM's parallel merge, parallelising final term comparisons and writing expressions to disk.  
+- Added an extra level to TFORM's parallel merge, parallelising term comparisons and writing expressions to disk.  
   Worth 0-7% depending on code and system characteristics.
   ([#903](https://github.com/form-dev/form/pull/903))
 - Improved performance of `CopySpectator` in TFORM.  
@@ -36,7 +36,7 @@ These changes are present on the master branch, and will form the basis of the n
 
 - Fixed problems when removing non-symbol content from input before creating extrasymbols and calling polynomial routines.
   ([#814](https://github.com/form-dev/form/pull/814))
-- **SEVERE** Fixed a bug in the flint interface, which lost overall factors of univariate
+- **SEVERE** Fixed a bug in the FLINT interface, which lost overall factors of univariate
   polynomials in modules which change FORM's sort ordering (`On highfirst;`) and also call `FactArg`.
   ([#860](https://github.com/form-dev/form/pull/860))
 - Fixed erroneous truncation of the Hide file when expressions are read from it in `InParallel;` mode.

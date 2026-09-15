@@ -12,7 +12,7 @@ These changes are present on the master branch, and will form the basis of the n
 
 ### Added
 
-- Print a warning if script setup commands are ignored due to being out of order.
+- Print a warning if script setup commands are ignored due to being provided out of order.
   ([#879](https://github.com/form-dev/form/pull/879))
 
 ### Changed
@@ -22,6 +22,15 @@ These changes are present on the master branch, and will form the basis of the n
   ([#829](https://github.com/form-dev/form/pull/829))
 - `On SortVerbose;` also prints the maximal term size encountered during processing.
   ([#875](https://github.com/form-dev/form/pull/875))
+
+### Performance
+
+- Added an extra level to TFORM's parallel merge, parallelising final term comparisons and writing expressions to disk.  
+  Worth 0-7% depending on code and system characteristics.
+  ([#903](https://github.com/form-dev/form/pull/903))
+- Improved performance of `CopySpectator` in TFORM.  
+  Worth 0-100% depending on code and system characteristics.
+  ([#905](https://github.com/form-dev/form/pull/905))
 
 ### Fixed
 
@@ -34,8 +43,22 @@ These changes are present on the master branch, and will form the basis of the n
   ([#865](https://github.com/form-dev/form/pull/865))
 - Fixed misaligned stats print when expression names are very long.
   ([#872](https://github.com/form-dev/form/pull/872))
+- Fixed crashes and erroneous output when making replacements in nested function arguments.
+  ([#874](https://github.com/form-dev/form/pull/874))
 - Fixed units error in `On HumanStats;`
   ([#896](https://github.com/form-dev/form/pull/896))
+- Fixed memory error when using `Transform` argument wildcards.
+  ([#894](https://github.com/form-dev/form/pull/894))
+- Fixed incorrect termination when using GRCC's maximal number of couplings, and increased the default number of couplings and legs.
+  ([#901](https://github.com/form-dev/form/pull/901)]
+- Properly clean up expressions which are redefined multiple times in a single module.
+  ([#901](https://github.com/form-dev/form/pull/900))
+- Fixed crashes due to products of vector wildcards.
+  ([#901](https://github.com/form-dev/form/pull/900))
+- Use of `InExpression` now works correctly for expressions which were redefined in the current module.
+  ([#901](https://github.com/form-dev/form/pull/900))
+- Fixed an issue which caused large amounts of unnecessary file overwriting when using `TableBase` `AddTo`.
+  ([#907](https://github.com/form-dev/form/pull/907))
 
 ---
 

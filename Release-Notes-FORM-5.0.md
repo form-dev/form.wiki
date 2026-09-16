@@ -59,6 +59,8 @@ These changes are present on the master branch, and will form the basis of the n
   ([#901](https://github.com/form-dev/form/pull/900))
 - Fixed an issue which caused large amounts of unnecessary file overwriting when using `TableBase` `AddTo`.
   ([#907](https://github.com/form-dev/form/pull/907))
+- Fixed an issue which caused `replace_` to be applied to multiple or nested denominator functions too early and for denominators containing only numbers to not be properly normalized.
+  ([#912](https://github.com/form-dev/form/pull/912))
 
 ---
 

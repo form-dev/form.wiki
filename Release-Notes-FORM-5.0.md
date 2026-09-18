@@ -1,12 +1,14 @@
 # FORM 5.0 Patch release notes:
 
+[v5.0.2](#changelog---form-502-2026-09-18) (2026-09-18)
+
 [v5.0.1](#changelog---form-501-2026-06-24) (2026-06-24)
 
 [v5.0.0](#changelog---form-500-2026-01-27) (2026-01-27)
 
 ---
 
-## Changelog - FORM 5.0.X (YYYY-MM-DD)
+## Changelog - FORM 5.0.2 (2026-09-18)
 
 These changes are present on the master branch, and will form the basis of the next release.
 

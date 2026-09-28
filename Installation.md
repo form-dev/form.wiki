@@ -10,7 +10,7 @@ TODO:
 The easiest way to install a stable version of FORM would be to use
 a package manager, although package managers tend to have old versions
 of FORM in their official repositories or FORM may not be available
-(see [Repology](https://repology.org/metapackage/form/versions)).
+(see [Repology](https://repology.org/metapackage/form/versions)<sup>[1](#myfootnote-repology)</sup>).
 
 <!--
 
@@ -59,7 +59,7 @@ sudo dnf install gcc-c++ make ruby rubygem-test-unit gmp-devel zlib-devel libzst
 ```
 sudo yum install gcc-c++ gmp-devel make ruby rubygem-minitest zlib-devel libzstd-devel
 ```
-- Cygwin (with apt-cyg<sup>[1](#myfootnote-apt-cyg)</sup>)
+- Cygwin (with apt-cyg<sup>[2](#myfootnote-apt-cyg)</sup>)
 ```
 apt-cyg update
 apt-cyg install gcc-g++ libgmp-devel make ruby ruby-test-unit zlib-devel
@@ -146,7 +146,10 @@ A GitHub Action ([setup-form](https://github.com/marketplace/actions/set-up-form
 
 ## Footnotes
 
-<a id="myfootnote-apt-cyg"><sup>1</sup></a>
+<a id="myfootnote-repology"><sup>1</sup></a>
+Temporary URL due to a [domain problem](https://github.com/repology/repology-rs/issues/560): https://repology.amdmi3.ru/project/form/versions.
+
+<a id="myfootnote-apt-cyg"><sup>2</sup></a>
 Unfortunately, the original `apt-cyg` development has been [discontinued](https://github.com/transcode-open/apt-cyg/issues/74).
 Several forks can be found [here](https://github.com/kou1okada/apt-cyg) and [elsewhere](https://github.com/kou1okada/apt-cyg/blob/master/other_forks.md).
 Of course, you can also use the official GUI program `setup-x86_64.exe` to install the dependencies.
